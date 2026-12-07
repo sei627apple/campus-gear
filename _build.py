@@ -197,7 +197,7 @@ q.addEventListener('input',apply); apply();
 })();
 </script>
 '''
-idx=head(f"{SITE}｜大学生のPC・ガジェット・デザインのメモ", "PCやガジェット、デザインが好きな大学生が、パソコン選びや便利な使い方、デザインのことを書いているブログです。", BASE, SITE, 'website', '', 'home')
+idx=head(f"{SITE}｜大学生のPC・ガジェット・デザインのメモ", "PCやガジェット、デザインが好きな大学生が、パソコン選びや便利な使い方、デザインのことを書いているブログです。", BASE, SITE, 'website', './', 'home')
 # Googleの検索結果にサイト名を正しく出すための構造化データ（トップページのみ）
 idx=idx.replace('</head>', '<script type="application/ld+json">'+json.dumps({"@context":"https://schema.org","@type":"WebSite","name":SITE,"alternateName":"CAMPUS GEAR","url":BASE},ensure_ascii=False)+'</script>\n</head>',1)
 idx+=f'''
@@ -217,10 +217,10 @@ idx+=f'''
   <p class="empty" hidden>条件に合う記事が見つかりませんでした。</p>
 </div>
 </main>
-'''+foot('', cats, INDEX_JS)
+'''+foot('./', cats, INDEX_JS)
 open('index.html','w').write(idx)
 
-about=head(f"このブログについて | {SITE}", "キャンパスギアの運営者情報、広告、プライバシーポリシー、免責事項について。", BASE+"about.html", "このブログについて", 'website', '', 'about')
+about=head(f"このブログについて | {SITE}", "キャンパスギアの運営者情報、広告、プライバシーポリシー、免責事項について。", BASE+"about.html", "このブログについて", 'website', './', 'about')
 about+='''
 <main id="main">
 <div class="wrap">
@@ -245,7 +245,7 @@ about+='''
 </article>
 </div>
 </main>
-'''+foot('', cats)
+'''+foot('./', cats)
 open('about.html','w').write(about)
 
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
