@@ -26,6 +26,9 @@ def head(title, desc, url, ogtitle, ogtype, root, active=''):
 <meta property="og:type" content="{ogtype}">
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="{SITE}">
+<meta property="og:image" content="{BASE}ogp.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
@@ -154,7 +157,18 @@ for i,p in enumerate(posts):
     rel=sorted(others, key=lambda q:(q['cat']!=p['cat'], q['order']))[:4]
     related='<section class="related" aria-labelledby="rel">\n  <h2 id="rel">あわせて読みたい</h2>\n  <ul>\n'+''.join(f'    <li><a href="{q["slug"]}.html">{q["title"]}</a></li>\n' for q in rel)+'  </ul>\n</section>\n'
     upd=f'<span>更新：<time datetime="{p["updated"]}">{jdate(p["updated"])}</time></span>' if p.get('updated') else ''
+    # Googleに記事の情報を伝える構造化データ（記事・パンくず）
+    org={"@type":"Organization","name":SITE,"url":BASE}
+    ld=[{"@context":"https://schema.org","@type":"BlogPosting","headline":p['title'],"description":p['description'],
+         "datePublished":p['date'],"dateModified":p.get('updated',p['date']),"mainEntityOfPage":url,
+         "image":BASE+"ogp.png","author":org,"publisher":org,"inLanguage":"ja"},
+        {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+         {"@type":"ListItem","position":1,"name":"ホーム","item":BASE},
+         {"@type":"ListItem","position":2,"name":p['cat'],"item":BASE+"?cat="+quote(p['cat'])},
+         {"@type":"ListItem","position":3,"name":p['title']}]}]
+    ldtag=''.join('<script type="application/ld+json">'+json.dumps(x,ensure_ascii=False)+'</script>\n' for x in ld)
     out=head(f"{p['title']} | {SITE}", p['description'], url, p['title'], 'article', '../')
+    out=out.replace('</head>', ldtag+'</head>', 1)
     out+=f'''
 <main id="main">
 <div class="wrap">
