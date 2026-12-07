@@ -2,6 +2,7 @@
 # 使い方: このフォルダで「python3 _build.py」を実行すると、
 # _src/ の記事から posts/・index.html・about.html・sitemap.xml を作り直します。
 import json, re, glob, math, html as H
+from urllib.parse import quote, urlsplit, parse_qsl, urlencode
 BASE = "https://sei627apple.github.io/campus-gear/"
 SITE = "キャンパスギア"
 GEAR = "M23.23 13.65 L25.96 13.81 L25.96 18.19 L23.23 18.35 L22.77 19.45 L24.59 21.50 L21.50 24.59 L19.45 22.77 L18.35 23.23 L18.19 25.96 L13.81 25.96 L13.65 23.23 L12.55 22.77 L10.50 24.59 L7.41 21.50 L9.23 19.45 L8.77 18.35 L6.04 18.19 L6.04 13.81 L8.77 13.65 L9.23 12.55 L7.41 10.50 L10.50 7.41 L12.55 9.23 L13.65 8.77 L13.81 6.04 L18.19 6.04 L18.35 8.77 L19.45 9.23 L21.50 7.41 L24.59 10.50 L22.77 12.55 Z M20.20 16 A4.2 4.2 0 1 0 11.80 16 A4.2 4.2 0 1 0 20.20 16 Z"
@@ -56,6 +57,50 @@ def foot(root, cats, extra_js=''):
 </body>
 </html>
 '''
+# ---- アフィリエイト（商品カード） ----
+# 記事の中に <!--ITEM {"name":"商品の種類","kw":"検索キーワード","note":"選ぶときのポイント"} --> と書くと、
+# Amazon・楽天市場・Yahoo!ショッピングの検索ボタンが付いた「商品カード」になります。
+# _affiliate.json にもしもアフィリエイトのリンクを入れると、ボタンが広告リンクに切り替わります。
+AFF = json.load(open('_affiliate.json'))
+STORES = [('amazon', 'Amazon', 'https://www.amazon.co.jp/s?k={}'),
+          ('rakuten', '楽天市場', 'https://search.rakuten.co.jp/search/mall/{}/'),
+          ('yahoo', 'Yahoo!ショッピング', 'https://shopping.yahoo.co.jp/search?p={}')]
+
+def store_link(key, url):
+    """広告リンクにできるときは (広告URL, True)、まだ設定がないときは (元のURL, False) を返す"""
+    v = (AFF.get('moshimo', {}).get(key) or '').strip()
+    if v.startswith('https://af.moshimo.com/'):
+        # もしもの管理画面で作ったリンクの「url=」の部分だけを差し替える
+        sp = urlsplit(v)
+        q = [(k, x) for k, x in parse_qsl(sp.query) if k != 'url'] + [('url', url)]
+        return f"{sp.scheme}://{sp.netloc}{sp.path}?{urlencode(q)}", True
+    tag = (AFF.get('amazon_tag') or '').strip()
+    if key == 'amazon' and tag:
+        return url + '&tag=' + quote(tag), True
+    return url, False
+
+def item_card(m, where):
+    try:
+        it = json.loads(m.group(1))
+    except ValueError as e:
+        raise SystemExit(f"{where}: ITEM の書き方がまちがっています（{e}）\n  {m.group(0)[:120]}")
+    if not it.get('name') or not it.get('kw'):
+        raise SystemExit(f"{where}: ITEM には name と kw が必要です\n  {m.group(0)[:120]}")
+    btns = ''
+    for key, label, tpl in STORES:
+        href, ad = store_link(key, tpl.format(quote(it['kw'])))
+        rel = 'sponsored noopener' if ad else 'nofollow noopener'
+        btns += f'<a class="item-btn {key}" href="{H.escape(href)}" target="_blank" rel="{rel}">{label}で探す</a>'
+    name = H.escape(it['name'])
+    note = f'\n      <p class="item-note">{H.escape(it["note"])}</p>' if it.get('note') else ''
+    return (f'<aside class="item" aria-label="{name}をさがす">\n'
+            f'    <div class="item-body">\n      <p class="item-label">さがすときは</p>\n'
+            f'      <p class="item-name">{name}</p>{note}\n    </div>\n'
+            f'    <div class="item-links">{btns}</div>\n  </aside>')
+
+def render_items(body, where):
+    return re.sub(r'<!--ITEM (\{.*?\}) -->', lambda m: item_card(m, where), body)
+
 def jdate(d): y,m,dd=d.split('-'); return f"{int(y)}年{int(m)}月{int(dd)}日"
 def dot(d): return d.replace('-', '.')
 
@@ -63,7 +108,16 @@ posts=[]
 for f in glob.glob('_src/*.html'):
     s=open(f).read()
     m=re.match(r'<!--META (\{.*?\}) -->\n', s, re.S)
-    p=json.loads(m.group(1)); p['body']=s[m.end():]; posts.append(p)
+    # 記事の情報（META）がちゃんと書けているかを確認する
+    if not m: raise SystemExit(f"{f}: 1行目に <!--META {{...}} --> がありません")
+    try: p=json.loads(m.group(1))
+    except ValueError as e: raise SystemExit(f"{f}: META の書き方がまちがっています（{e}）")
+    miss=[k for k in ('slug','title','description','excerpt','date','cat','order') if k not in p]
+    if miss: raise SystemExit(f"{f}: META に {', '.join(miss)} がありません")
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', p['date']): raise SystemExit(f"{f}: date は 2026-10-01 の形で書いてください")
+    if f != f"_src/{p['slug']}.html": raise SystemExit(f"{f}: ファイル名と slug をそろえてください")
+    p['body']=render_items(s[m.end():], f); posts.append(p)
+if len({p['slug'] for p in posts})!=len(posts): raise SystemExit('slug が重複しています')
 posts.sort(key=lambda p:(p['date'], p['order']), reverse=True)
 cats=[c for c in CAT_ORDER if any(p['cat']==c for p in posts)]+sorted({p['cat'] for p in posts}-set(CAT_ORDER))
 
@@ -98,6 +152,7 @@ for i,p in enumerate(posts):
     others=[q for q in posts if q is not p and q is not newer and q is not older]
     rel=sorted(others, key=lambda q:(q['cat']!=p['cat'], q['order']))[:4]
     related='<section class="related" aria-labelledby="rel">\n  <h2 id="rel">あわせて読みたい</h2>\n  <ul>\n'+''.join(f'    <li><a href="{q["slug"]}.html">{q["title"]}</a></li>\n' for q in rel)+'  </ul>\n</section>\n'
+    upd=f'<span>更新：<time datetime="{p["updated"]}">{jdate(p["updated"])}</time></span>' if p.get('updated') else ''
     out=head(f"{p['title']} | {SITE}", p['description'], url, p['title'], 'article', '../')
     out+=f'''
 <main id="main">
@@ -106,7 +161,7 @@ for i,p in enumerate(posts):
   <nav class="crumbs" aria-label="現在地"><a href="../">ホーム</a><span>›</span><a href="../?cat={H.escape(p['cat'])}">{p['cat']}</a></nav>
   <p class="pr">※この記事にはプロモーションが含まれることがあります</p>
   <h1>{p['title']}</h1>
-  <div class="article-meta"><span class="tag">{p['cat']}</span><time datetime="{p['date']}">{jdate(p['date'])}</time><span>約{mins}分で読めます</span></div>
+  <div class="article-meta"><span class="tag">{p['cat']}</span><time datetime="{p['date']}">{jdate(p['date'])}</time>{upd}<span>約{mins}分で読めます</span></div>
 {toc}  <div class="body">
 {body.rstrip()}
   </div>
@@ -175,7 +230,7 @@ about+='''
   <p>キャンパスギアは、PCやガジェット、デザインが好きな大学生が書いているブログです。パソコンの選び方や便利な使い方、レポートや発表で使えるちょっとしたコツなど、大学生活で役に立ちそうなことを書いています。</p>
   <p>内容の間違いや、わかりにくいところがあれば直していきます。</p>
   <h2>広告について</h2>
-  <p>このブログでは、Amazonアソシエイトや楽天アフィリエイトなどのアフィリエイトプログラムを利用して、商品やサービスを紹介することがあります。紹介しているリンクから商品が購入されると、運営者に報酬が入ることがあります。広告を含む記事には、その旨を記載しています。</p>
+  <p>このブログでは、もしもアフィリエイトなどのアフィリエイトプログラムを利用して、Amazon、楽天市場、Yahoo!ショッピングなどの商品やサービスを紹介することがあります。紹介しているリンクから商品が購入されると、運営者に報酬が入ることがあります。広告を含む記事には、その旨を記載しています。</p>
   <h2>プライバシーポリシー</h2>
   <p>このブログでは、アクセス状況を知るために、Cloudflare社のアクセス解析ツール「Cloudflare Web Analytics」を使っています。このツールはCookieを使わず、閲覧したページやおおまかな地域、使っているブラウザなどの情報を、個人を特定しない形で集めます。集めた情報は、ブログの改善のためだけに使います。詳しくは<a href="https://www.cloudflare.com/ja-jp/privacypolicy/" target="_blank" rel="noopener">Cloudflareのプライバシーポリシー</a>をご覧ください。</p>
   <p>今後、広告配信サービスなどを使う場合は、このページに追記します。</p>
@@ -192,7 +247,7 @@ open('about.html','w').write(about)
 
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 sm+=f'  <url><loc>{BASE}</loc></url>\n  <url><loc>{BASE}about.html</loc></url>\n'
-sm+=''.join(f"  <url><loc>{BASE}posts/{p['slug']}.html</loc><lastmod>{p['date']}</lastmod></url>\n" for p in posts)
+sm+=''.join(f"  <url><loc>{BASE}posts/{p['slug']}.html</loc><lastmod>{p.get('updated', p['date'])}</lastmod></url>\n" for p in posts)
 sm+='</urlset>\n'
 open('sitemap.xml','w').write(sm)
 print(len(posts),'posts built;', cats)

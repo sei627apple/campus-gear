@@ -228,3 +228,15 @@ th { font-weight: 700; border-bottom: 2px solid var(--ink); white-space: nowrap;
 }
 @media (max-width: 600px) { .nav-home { display: none; } }
 .site-footer .brand { color: var(--text); text-decoration: none; }
+
+/* 商品カード（アフィリエイト） */
+.item { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 24px 0 32px; background: #fff; }
+.body .item-label { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; color: var(--faint); margin: 0 0 4px; }
+.body .item-name { font-size: 16px; font-weight: 700; line-height: 1.6; margin: 0; }
+.body .item-note { font-size: 13px; color: var(--sub); line-height: 1.75; margin: 6px 0 0; }
+.item-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; margin-top: 14px; }
+.body .item-btn { display: block; text-align: center; font-size: 14px; font-weight: 700; line-height: 1.4; padding: 11px 10px; border-radius: 8px; text-decoration: none; color: #fff; }
+.item-btn:hover { opacity: .85; }
+.body .item-btn.amazon { background: #ff9900; color: #111; }
+.body .item-btn.rakuten { background: #bf0000; }
+.body .item-btn.yahoo { background: #d6002b; }
