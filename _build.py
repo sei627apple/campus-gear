@@ -90,7 +90,8 @@ def item_card(m, where):
     for key, label, tpl in STORES:
         href, ad = store_link(key, tpl.format(quote(it['kw'])))
         rel = 'sponsored noopener' if ad else 'nofollow noopener'
-        btns += f'<a class="item-btn {key}" href="{H.escape(href)}" target="_blank" rel="{rel}">{label}で探す</a>'
+        extra = ' referrerpolicy="no-referrer-when-downgrade"' if ad else ''  # もしもの公式コードと同じ指定
+        btns += f'<a class="item-btn {key}" href="{H.escape(href)}" target="_blank" rel="{rel}"{extra}>{label}で探す</a>'
     name = H.escape(it['name'])
     note = f'\n      <p class="item-note">{H.escape(it["note"])}</p>' if it.get('note') else ''
     return (f'<aside class="item" aria-label="{name}をさがす">\n'
