@@ -142,6 +142,13 @@ for i,p in enumerate(posts):
         heads.append(re.sub('<[^>]+>','',m.group(1)))
         return f'<h2 id="s{len(heads)}">{m.group(1)}</h2>'
     body=re.sub(r'<h2>(.*?)</h2>', addid, body)
+    # 「よくある質問」の見出しがあれば、<h3>質問</h3><p>答え</p> の組を構造化データ（FAQPage）にする
+    faq=[]
+    fm=re.search(r'<h2 id="s\d+">よくある質問</h2>(.*?)(?=<h2|\Z)', body, re.S)
+    if fm:
+        for q,a in re.findall(r'<h3>(.*?)</h3>(.*?)(?=<h3>|\Z)', fm.group(1), re.S):
+            ans=' '.join(re.sub(r'\s+',' ',re.sub('<[^>]+>','',x)).strip() for x in re.findall(r'<p[^>]*>(.*?)</p>', a, re.S))
+            if ans: faq.append({"@type":"Question","name":re.sub('<[^>]+>','',q).strip(),"acceptedAnswer":{"@type":"Answer","text":ans}})
     text=re.sub('<[^>]+>','',body)
     mins=max(1, math.ceil(len(re.sub(r'\s','',text))/500))
     toc=''
@@ -166,6 +173,7 @@ for i,p in enumerate(posts):
          {"@type":"ListItem","position":1,"name":"ホーム","item":BASE},
          {"@type":"ListItem","position":2,"name":p['cat'],"item":BASE+"?cat="+quote(p['cat'])},
          {"@type":"ListItem","position":3,"name":p['title']}]}]
+    if len(faq)>=2: ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq})
     ldtag=''.join('<script type="application/ld+json">'+json.dumps(x,ensure_ascii=False)+'</script>\n' for x in ld)
     out=head(f"{p['title']} | {SITE}", p['description'], url, p['title'], 'article', '../')
     out=out.replace('</head>', ldtag+'</head>', 1)
