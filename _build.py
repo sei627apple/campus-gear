@@ -4,7 +4,8 @@
 import json, re, glob, math, html as H
 from urllib.parse import quote, urlsplit, parse_qsl, urlencode
 import _pasosuke as PS
-BASE = "https://sei627apple.github.io/campus-gear/"
+BASE = "https://campus-gear.com/"
+YOUTUBE = "https://www.youtube.com/@campus-gear"
 SITE = "キャンパスギア"
 GEAR = "M23.23 13.65 L25.96 13.81 L25.96 18.19 L23.23 18.35 L22.77 19.45 L24.59 21.50 L21.50 24.59 L19.45 22.77 L18.35 23.23 L18.19 25.96 L13.81 25.96 L13.65 23.23 L12.55 22.77 L10.50 24.59 L7.41 21.50 L9.23 19.45 L8.77 18.35 L6.04 18.19 L6.04 13.81 L8.77 13.65 L9.23 12.55 L7.41 10.50 L10.50 7.41 L12.55 9.23 L13.65 8.77 L13.81 6.04 L18.19 6.04 L18.35 8.77 L19.45 9.23 L21.50 7.41 L24.59 10.50 L22.77 12.55 Z M20.20 16 A4.2 4.2 0 1 0 11.80 16 A4.2 4.2 0 1 0 20.20 16 Z"
 LOGO = f'<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#161616"/><path fill="#fff" fill-rule="evenodd" d="{GEAR}"/><circle cx="16" cy="16" r="2.2" fill="#f5c400"/></svg>'
@@ -52,7 +53,7 @@ def foot(root, cats, extra_js=''):
   <div class="wrap">
     <div class="footer-grid">
       <a class="brand" href="{root}">{LOGO}<span class="brand-text"><span class="brand-ja">{SITE}</span><span class="brand-en">CAMPUS GEAR</span></span></a>
-      <nav class="footer-cats" aria-label="カテゴリ">{catlinks}<a href="{root}about.html">このブログについて</a></nav>
+      <nav class="footer-cats" aria-label="カテゴリ">{catlinks}<a href="{root}about.html">このブログについて</a><a href="{YOUTUBE}" target="_blank" rel="noopener">YouTube</a></nav>
     </div>
     <p>このサイトはアフィリエイト広告（Amazonアソシエイト含む）を掲載しています。記事内のリンクには広告が含まれることがあります。</p>
     <p>&copy; 2026 {SITE}</p>
@@ -283,6 +284,8 @@ about+='''
     <tr><th>苦手なもの</th><td>レポート提出前のフリーズ、キーボードにこぼれるコーヒー</td></tr>
     <tr><th>口ぐせ</th><td>「〜じゃん！」</td></tr>
   </table>
+  <h2>YouTube</h2>
+  <p>パソ助が出てくるショート動画を、YouTubeチャンネル「<a href="https://www.youtube.com/@campus-gear" target="_blank" rel="noopener">キャンパスギア（@campus-gear）</a>」で公開しています。</p>
   <h2>広告について</h2>
   <p>このブログでは、もしもアフィリエイトなどのアフィリエイトプログラムを利用して、Amazon、楽天市場、Yahoo!ショッピングなどの商品やサービスを紹介することがあります。紹介しているリンクから商品が購入されると、運営者に報酬が入ることがあります。</p>
   <p>このサイトはアフィリエイト広告（Amazonアソシエイト含む）を掲載しています。Amazonのアソシエイトとして、キャンパスギアは適格販売により収入を得ています。</p>
@@ -302,7 +305,7 @@ about+='''
 open('about.html','w').write(about)
 
 open('pasosuke.css','w').write('/* パソ助の動き（_pasosuke.py から自動で作られます。直接編集しないでください） */'+PS.css('.ps'))
-nf=head(f"ページが見つかりません | {SITE}", "お探しのページは見つかりませんでした。", BASE+"404.html", "ページが見つかりません", 'website', '/campus-gear/')
+nf=head(f"ページが見つかりません | {SITE}", "お探しのページは見つかりませんでした。", BASE+"404.html", "ページが見つかりません", 'website', '/')
 nf=nf.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="robots" content="noindex">',1)
 nf+=f'''
 <main id="main">
@@ -311,11 +314,11 @@ nf+=f'''
   {PS.svg('freeze','idle')}
   <h1>ページが見つかりません</h1>
   <p>パソ助が固まってしまいました……。<br>ページが移動したか、URLがまちがっているかもしれません。</p>
-  <p><a class="nf-btn" href="/campus-gear/">記事一覧へ戻る</a></p>
+  <p><a class="nf-btn" href="/">記事一覧へ戻る</a></p>
 </div>
 </div>
 </main>
-'''+foot('/campus-gear/', cats)
+'''+foot('/', cats)
 open('404.html','w').write(nf)
 
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

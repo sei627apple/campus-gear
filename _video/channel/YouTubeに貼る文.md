@@ -21,14 +21,13 @@
 
 くわしい解説はブログ「キャンパスギア」で書いています。
 ▼ブログ
-https://sei627apple.github.io/campus-gear/
+https://campus-gear.com/
 
 ### リンク（「リンクを追加」）
 - タイトル：ブログ「キャンパスギア」
-- URL：https://sei627apple.github.io/campus-gear/
+- URL：https://campus-gear.com/
 
 ※ ショート動画の説明文の URL は、見る人が押せないことがあります。チャンネルのリンクに入れておくと、チャンネル名の下から開けます。
-※ ドメインを campus-gear.com に変えたあとは、ここの URL も変えます（古い URL も自動で新しいほうへ飛ぶので、急がなくてだいじょうぶです）。
 
 ---
 
@@ -46,7 +45,7 @@ https://sei627apple.github.io/campus-gear/
 Wordの「自動保存」をオンにして、ファイルをOneDriveに保存しておくと、数秒ごとに自動で保存されます。前の状態に戻すこともできます。（Microsoft 365 が必要）
 
 ▼くわしくはブログで
-https://sei627apple.github.io/campus-gear/posts/pc-backup-guide.html
+https://campus-gear.com/posts/pc-backup-guide.html
 
 音声：AivisSpeech（阿井田 茂／まお）
 #Word #レポート #大学生あるある #大学生 #キャンパスギア
@@ -64,7 +63,7 @@ https://sei627apple.github.io/campus-gear/posts/pc-backup-guide.html
 無料の文献管理ソフト「Zotero」を使うと、Wordで引用を選ぶだけで参考文献リストが自動でできます。
 
 ▼くわしくはブログで
-https://sei627apple.github.io/campus-gear/posts/zotero-reference-manager.html
+https://campus-gear.com/posts/zotero-reference-manager.html
 
 音声：AivisSpeech（阿井田 茂／まお）
 #卒論 #Zotero #大学生 #キャンパスギア
@@ -82,7 +81,7 @@ https://sei627apple.github.io/campus-gear/posts/zotero-reference-manager.html
 メモリ16GB・ストレージ512GB・重さ1.3kgまで・バッテリー公称10時間以上が目安。買う前に、大学の推奨スペックとOfficeの案内も確認しましょう。
 
 ▼くわしくはブログで
-https://sei627apple.github.io/campus-gear/posts/university-laptop-guide.html
+https://campus-gear.com/posts/university-laptop-guide.html
 
 音声：AivisSpeech
 #ノートパソコン #新入生 #パソコン選び #大学生 #キャンパスギア
