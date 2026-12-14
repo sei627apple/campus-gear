@@ -11,8 +11,8 @@
 キャンパスギア｜大学生のパソコンとガジェット
 
 ### ハンドル（@ のあとの名前）
-campusgear
-（使われていたら campus-gear や campusgear-blog を試す）
+@campus-gear（設定ずみ）
+チャンネルの URL：https://www.youtube.com/@campus-gear
 
 ### 説明
 大学生の「パソコンどうしよう？」を、ショート動画でサクッと解決するチャンネルです。
