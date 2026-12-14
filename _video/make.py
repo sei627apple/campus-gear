@@ -1,7 +1,7 @@
 # キャンパスギア ショート動画メーカー
 # 使い方: python3 make.py videos/動画名.json
 #   → out/動画名/video.mp4 ができる
-#   audio/動画名/s01.wav, s02.wav ... があれば、ナレーションと字幕を付けて、声の長さに合わせて場面の長さを決める
+#   voice/動画名/ か audio/動画名/ に s01.m4a（または .wav）, s02 ... があれば、ナレーションと字幕を付けて、声の長さに合わせて場面の長さを決める
 import json, os, re, sys, subprocess, html as H, shutil
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -156,15 +156,21 @@ def main(spec_path):
     spec = json.load(open(spec_path))
     name = os.path.splitext(os.path.basename(spec_path))[0]
     out = os.path.join(ROOT, 'out', name); os.makedirs(out, exist_ok=True)
-    adir = os.path.join(ROOT, 'audio', name)
     scenes = spec['scenes']
+    # ナレーション音声：voice/動画名/（Macで作ってGitHubで届いたもの）か audio/動画名/ の s01.m4a / s01.wav ...
+    def find_audio(i):
+        for d in ('voice', 'audio'):
+            for ext in ('m4a', 'wav'):
+                p = os.path.join(ROOT, d, name, f's{i+1:02d}.{ext}')
+                if os.path.exists(p): return p
+        return None
     # 場面の長さを決める（ナレーションがあれば、その長さ＋少しの間）
-    has_audio = all(os.path.exists(os.path.join(adir, f's{i+1:02d}.wav')) for i in range(len(scenes)))
+    has_audio = all(find_audio(i) for i in range(len(scenes)))
     t = 0.0
     for i, sc in enumerate(scenes):
         base = sc.get('dur', 2.6)
         if has_audio:
-            sc['_alen'] = audio_len(os.path.join(adir, f's{i+1:02d}.wav'))
+            sc['_alen'] = audio_len(find_audio(i))
             base = max(sc['_alen'] + spec.get('gap', 0.28), 1.6)
         sc['_at'], sc['_len'] = t, base
         t += base
@@ -191,7 +197,7 @@ def main(spec_path):
         # 場面の開始時刻に合わせてナレーションを並べる
         ins, flt = [], []
         for i, sc in enumerate(scenes):
-            ins += ['-i', os.path.join(adir, f's{i+1:02d}.wav')]
+            ins += ['-i', find_audio(i)]
             ms = int((sc['_at'] + 0.12) * 1000)
             flt.append(f'[{i+1}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={ms}|{ms}[a{i}]')
         flt.append(''.join(f'[a{i}]' for i in range(len(scenes))) + f'amix=inputs={len(scenes)}:normalize=0,apad,atrim=0:{total},loudnorm=I=-16:TP=-1.5[aout]')
