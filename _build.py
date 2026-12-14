@@ -23,6 +23,7 @@ def head(title, desc, url, ogtitle, ogtype, root, active=''):
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#ffffff">
 <meta name="google-site-verification" content="px3PQoKTtbqM-c-VHl2T7kXuzPvQNFVLgsJrkCguZck">
+<meta name="google-site-verification" content="N_dPGihrKOMEiszY5kCBB9Pzj89CIzlNzmTGXrkW3EQ">
 <meta property="og:title" content="{ogtitle}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="{ogtype}">
