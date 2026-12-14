@@ -300,7 +300,9 @@ def main(spec_path):
         y = spec['youtube']
         txt = [y['title'], '', y.get('description', '')]
         if spec.get('article'): txt += ['', '▼くわしくはブログで', spec['article']]
-        txt += ['', '音声：AivisSpeech（阿井田 茂／まお）', '#大学生 #パソコン #キャンパスギア']
+        tags = ['#' + t.lstrip('#') for t in y.get('tags', [])]
+        tags += [t for t in ['#大学生', '#キャンパスギア'] if t not in tags]
+        txt += ['', '音声：AivisSpeech（阿井田 茂／まお）', ' '.join(tags[:5])]
         open(os.path.join(out, 'youtube.txt'), 'w').write('\n'.join(txt) + '\n')
     if '--html' in sys.argv or '--check' in sys.argv:
         print(os.path.join(out, 'index.html'), total); return

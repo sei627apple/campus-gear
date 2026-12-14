@@ -163,7 +163,12 @@
  ],
  "article": "https://sei627apple.github.io/campus-gear/posts/pc-backup-guide.html",
  "youtube": {
-  "title": "提出5分前にパソコンが固まった大学生【Word自動保存】",
-  "description": "Wordの「自動保存」をオンにして、ファイルをOneDriveに保存しておくと、数秒ごとに自動で保存されます。前の状態に戻すこともできます。（Microsoft 365 が必要）"
+  "title": "提出5分前にパソコンが固まった…Wordの自動保存してる？",
+  "description": "Wordの「自動保存」をオンにして、ファイルをOneDriveに保存しておくと、数秒ごとに自動で保存されます。前の状態に戻すこともできます。（Microsoft 365 が必要）",
+  "tags": [
+   "Word",
+   "レポート",
+   "大学生あるある"
+  ]
  }
 }

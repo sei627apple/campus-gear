@@ -1,7 +1,7 @@
 {
  "title": "卒論の参考文献、まだ手書き？",
  "article": "https://sei627apple.github.io/campus-gear/posts/zotero-reference-manager.html",
- "youtube": {"title": "卒論の参考文献リスト、まだ手で書いてるの？【Zotero】", "description": "無料の文献管理ソフト「Zotero」を使うと、Wordで引用を選ぶだけで参考文献リストが自動でできます。"},
+ "youtube": {"title": "卒論の参考文献リスト、まだ手で書いてるの？【Zotero】", "description": "無料の文献管理ソフト「Zotero」を使うと、Wordで引用を選ぶだけで参考文献リストが自動でできます。", "tags": ["卒論", "Zotero", "大学生"]},
  "beats": [
   {"speaker": "narr", "line": "卒論の提出前日。\n参考文献リストは、まだ手書き。", "say": "卒論の提出前日。参考文献リストは、まだ手書き。", "face": "normal", "pose": "walk", "fx": "enter",
    "stage": {"type": "title", "kicker": "卒論 提出前日", "title": "参考文献リスト\n**まだ手書き**"}},
