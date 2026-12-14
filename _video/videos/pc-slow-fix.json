@@ -1,0 +1,136 @@
+{
+ "title": "締め切り前にパソコンが重い",
+ "article": "https://campus-gear.com/posts/pc-slow-fix.html",
+ "youtube": {
+  "title": "締め切り前に限ってパソコンが重い…まず試すのはこれ",
+  "description": "パソコンが重いときは、買い替えの前に、再起動・重いアプリを探す・ブラウザのタブを減らす、の順で試してみてください。",
+  "tags": [
+   "パソコントラブル",
+   "レポート",
+   "大学生あるある"
+  ]
+ },
+ "beats": [
+  {
+   "speaker": "narr",
+   "line": "レポートの締め切り、1時間前。",
+   "say": "レポートの締め切り、いちじかんまえ。",
+   "face": "normal",
+   "pose": "walk",
+   "fx": "enter",
+   "stage": {
+    "type": "clock",
+    "label": "レポートの締め切りまで",
+    "time": "22:59",
+    "sub": "〆切 23:59"
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "ぼく……\nなんだか重い……",
+   "say": "ぼく……なんだか重い……",
+   "face": "sleepy",
+   "pose": "slump"
+  },
+  {
+   "speaker": "narr",
+   "line": "文字を打っても、なかなか出てきません。",
+   "face": "freeze",
+   "pose": "idle",
+   "sfx": "glitch",
+   "hold": 0.2,
+   "stage": {
+    "type": "title",
+    "kicker": "こんなときに限って",
+    "title": "パソコンが\n**重い**"
+   },
+   "ono": {
+    "text": "ガーン",
+    "color": "#e5484d",
+    "left": 330,
+    "top": 890
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "もう\n買い替え……？",
+   "say": "もう、買い替え……？",
+   "face": "cry",
+   "pose": "slump"
+  },
+  {
+   "speaker": "narr",
+   "line": "その前に、お金をかけずに試せることがあります。",
+   "face": "surprise",
+   "pose": "idle",
+   "sfx": "pop",
+   "stage": {
+    "type": "title",
+    "kicker": "買い替えの前に",
+    "title": "**お金をかけずに**\n試せること"
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "まずは再起動。これで直ることが、いちばん多いんです。",
+   "face": "normal",
+   "pose": "point",
+   "sfx": "pop",
+   "stage": {
+    "type": "card",
+    "tag": "試す順番",
+    "title": "簡単なものから**順番に**",
+    "ui": "list",
+    "items": [
+     "再起動する",
+     "重くしているアプリを探す",
+     "ブラウザのタブを減らす"
+    ]
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "作業中のファイルは、先に保存してから再起動してくださいね。",
+   "face": "think",
+   "pose": "think"
+  },
+  {
+   "speaker": "paso",
+   "line": "再起動したら\n軽くなったじゃん！",
+   "say": "再起動したら、軽くなったじゃん！",
+   "face": "sparkle",
+   "pose": "cheer",
+   "sfx": "sparkle",
+   "ono": {
+    "text": "キラーン",
+    "color": "#f5c400",
+    "left": 300,
+    "top": 880
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "大きなアップデートは、締め切り前は避けて、時間があるときに。",
+   "face": "normal",
+   "pose": "idle",
+   "sfx": "pop",
+   "stage": {
+    "type": "title",
+    "kicker": "アップデートは",
+    "title": "締め切り前は\n**避ける**"
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "たまには\n休ませてね！",
+   "say": "たまには、休ませてね！",
+   "face": "wink",
+   "pose": "wave",
+   "stage": {
+    "type": "end",
+    "title": "大学生のパソコンの\n「困った」を解決",
+    "note": "ほかの方法はブログで"
+   }
+  }
+ ]
+}

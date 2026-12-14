@@ -1,0 +1,125 @@
+{
+ "title": "iPadだけで大学いける？",
+ "article": "https://campus-gear.com/posts/ipad-only-for-university.html",
+ "youtube": {
+  "title": "iPadだけで大学いける？困るのは「出す・作る」とき【新入生】",
+  "description": "iPadは授業ノートや資料を読むのは得意ですが、長いレポートや大学が指定するソフトでは困ることがあります。迷ったら、まずノートパソコンを1台用意するのがおすすめです。",
+  "tags": [
+   "iPad",
+   "新入生",
+   "ノートパソコン"
+  ]
+ },
+ "beats": [
+  {
+   "speaker": "narr",
+   "line": "軽いし、ノートも取れる。\n大学はiPadだけで十分？",
+   "say": "軽いし、ノートも取れる。大学は、アイパッドだけで十分？",
+   "face": "normal",
+   "pose": "walk",
+   "fx": "enter",
+   "stage": {
+    "type": "title",
+    "kicker": "新入生の迷い",
+    "title": "**iPadだけ**で\n大学いける？"
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "ぼくの出番、\nないじゃん……",
+   "say": "ぼくの出番、ないじゃん……",
+   "face": "sad",
+   "pose": "slump"
+  },
+  {
+   "speaker": "narr",
+   "line": "授業を「受ける」だけなら、iPadでもたいていできます。",
+   "say": "授業を受けるだけなら、アイパッドでも、たいていできます。",
+   "face": "surprise",
+   "pose": "idle",
+   "sfx": "pop",
+   "stage": {
+    "type": "title",
+    "kicker": "授業を受けるだけなら",
+    "title": "iPadでも\n**たいていできる**"
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "困りやすいのは、「出す・作る」とき。",
+   "face": "think",
+   "pose": "think",
+   "sfx": "fail",
+   "hold": 0.2,
+   "stage": {
+    "type": "card",
+    "tag": "iPadで困りやすい場面",
+    "title": "**出す・作る**ときに注意",
+    "ui": "list",
+    "items": [
+     "何千字のレポートを書く",
+     "Excelで表やグラフを作る",
+     "大学が指定するソフトを入れる"
+    ]
+   },
+   "ono": {
+    "text": "ガーン",
+    "color": "#e5484d",
+    "left": 330,
+    "top": 890
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "指定のソフトがiPadで動かないと、大学のパソコン室を使うしかありません。",
+   "say": "指定のソフトがアイパッドで動かないと、大学のパソコン室を使うしかありません。",
+   "face": "panic",
+   "pose": "panic"
+  },
+  {
+   "speaker": "paso",
+   "line": "やっぱり\nぼくがいるじゃん！",
+   "say": "やっぱり、ぼくがいるじゃん！",
+   "face": "proud",
+   "pose": "cheer",
+   "sfx": "sparkle",
+   "ono": {
+    "text": "キラーン",
+    "color": "#f5c400",
+    "left": 300,
+    "top": 880
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "迷ったら、まずノートパソコン。手書きのノートを取りたくなったら、iPadを足しましょう。",
+   "say": "迷ったら、まずノートパソコン。手書きのノートを取りたくなったら、アイパッドを足しましょう。",
+   "face": "normal",
+   "pose": "point",
+   "sfx": "pop",
+   "stage": {
+    "type": "title",
+    "kicker": "迷ったら",
+    "title": "まず**ノートパソコン**\niPadはあとから"
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "大学の案内で、タブレットでもよいかを確認してくださいね。",
+   "face": "think",
+   "pose": "think"
+  },
+  {
+   "speaker": "paso",
+   "line": "iPadとは\nなかよくするね！",
+   "say": "アイパッドとは、なかよくするね！",
+   "face": "wink",
+   "pose": "wave",
+   "stage": {
+    "type": "end",
+    "title": "大学生のパソコンの\n「困った」を解決",
+    "note": "くらべ方はブログで"
+   }
+  }
+ ]
+}

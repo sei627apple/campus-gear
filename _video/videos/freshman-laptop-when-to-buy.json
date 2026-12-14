@@ -1,0 +1,149 @@
+{
+ "title": "合格したらすぐパソコン買う？",
+ "article": "https://campus-gear.com/posts/freshman-laptop-when-to-buy.html",
+ "youtube": {
+  "title": "合格してすぐパソコン買っちゃった…その前に確認して【新入生】",
+  "description": "ノートパソコンは、大学から届く案内で「推奨パソコン」の条件を確認してから買い、3月中旬までに手元に届くようにするのがおすすめです。",
+  "tags": [
+   "新入生",
+   "ノートパソコン",
+   "大学準備"
+  ]
+ },
+ "beats": [
+  {
+   "speaker": "narr",
+   "line": "大学に合格。\nうれしくて、すぐパソコンを買いました。",
+   "say": "大学に合格。うれしくて、すぐパソコンを買いました。",
+   "face": "happy",
+   "pose": "walk",
+   "fx": "enter",
+   "stage": {
+    "type": "title",
+    "kicker": "合格、おめでとう",
+    "title": "すぐに\n**パソコン購入**"
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "ぼく、今日から\n大学生じゃん！",
+   "say": "ぼく、今日から大学生じゃん！",
+   "face": "sparkle",
+   "pose": "cheer"
+  },
+  {
+   "speaker": "narr",
+   "line": "そこへ、大学から案内が届きます。",
+   "face": "surprise",
+   "pose": "idle",
+   "sfx": "fail",
+   "hold": 0.2,
+   "stage": {
+    "type": "title",
+    "kicker": "大学からの案内",
+    "title": "「推奨パソコンの\n**条件**はこちら」"
+   },
+   "ono": {
+    "text": "ガーン",
+    "color": "#e5484d",
+    "left": 330,
+    "top": 890
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "ぼく、条件に\n合ってる……？",
+   "say": "ぼく、条件に合ってる……？",
+   "face": "panic",
+   "pose": "panic"
+  },
+  {
+   "speaker": "narr",
+   "line": "OSやメモリの量など、条件が決まっている大学もあります。",
+   "face": "think",
+   "pose": "think",
+   "sfx": "pop",
+   "stage": {
+    "type": "card",
+    "tag": "案内で確認すること",
+    "title": "買う前に**チェック**",
+    "ui": "list",
+    "items": [
+     "推奨パソコンの条件（OS・メモリなど）",
+     "生協の申込期限",
+     "Officeが大学で使えるか"
+    ]
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "合わなかったら、買い直しになってしまいます。",
+   "face": "cry",
+   "pose": "slump",
+   "hold": 0.2
+  },
+  {
+   "speaker": "paso",
+   "line": "そんなぁ……",
+   "face": "cry",
+   "pose": "slump"
+  },
+  {
+   "speaker": "narr",
+   "line": "おすすめは、案内を見てから買って、3月中旬までに届くようにすること。",
+   "say": "おすすめは、案内を見てから買って、さんがつちゅうじゅんまでに届くようにすること。",
+   "face": "surprise",
+   "pose": "idle",
+   "sfx": "pop",
+   "stage": {
+    "type": "title",
+    "kicker": "買う時期の目安",
+    "title": "案内を見てから\n**3月中旬**までに"
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "届いたら、入学前に初期設定とアップデートを済ませておきましょう。",
+   "face": "normal",
+   "pose": "point",
+   "sfx": "pop",
+   "stage": {
+    "type": "card",
+    "tag": "届いたらすぐ",
+    "title": "入学前に**準備**",
+    "ui": "list",
+    "items": [
+     "動作を確認する",
+     "初期設定をする",
+     "アップデートを最後まで"
+    ]
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "これで入学式も\nこわくないじゃん！",
+   "say": "これで入学式もこわくないじゃん！",
+   "face": "sparkle",
+   "pose": "cheer",
+   "sfx": "sparkle",
+   "ono": {
+    "text": "キラーン",
+    "color": "#f5c400",
+    "left": 300,
+    "top": 880
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "まずは案内を\nチェックしてね！",
+   "say": "まずは案内をチェックしてね！",
+   "face": "wink",
+   "pose": "wave",
+   "stage": {
+    "type": "end",
+    "title": "大学生のパソコンの\n「困った」を解決",
+    "note": "くわしくはブログで"
+   }
+  }
+ ]
+}

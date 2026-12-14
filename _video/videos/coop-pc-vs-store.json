@@ -1,0 +1,137 @@
+{
+ "title": "生協のパソコン、高すぎない？",
+ "article": "https://campus-gear.com/posts/coop-pc-vs-store.html",
+ "youtube": {
+  "title": "生協のパソコンって高くない？ネットとのちがいは「壊したとき」【新入生】",
+  "description": "大学生協のパソコンと、家電量販店・ネットのパソコンのいちばんの違いは「壊したときの備え」です。保証の中身は、自分の大学の生協のパンフレットで確認しましょう。",
+  "tags": [
+   "大学生協",
+   "新入生",
+   "ノートパソコン"
+  ]
+ },
+ "beats": [
+  {
+   "speaker": "narr",
+   "line": "大学から届いた、生協パソコンのパンフレット。",
+   "face": "normal",
+   "pose": "walk",
+   "fx": "enter",
+   "stage": {
+    "type": "title",
+    "kicker": "大学から届いた",
+    "title": "**生協パソコン**の\nパンフレット"
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "ネットより\n高くない……？",
+   "say": "ネットより、高くない……？",
+   "face": "think",
+   "pose": "think"
+  },
+  {
+   "speaker": "narr",
+   "line": "同じくらいの性能なら、ネットのほうが安いことが多いです。",
+   "face": "surprise",
+   "pose": "idle",
+   "sfx": "pop",
+   "stage": {
+    "type": "title",
+    "kicker": "本体の値段だけなら",
+    "title": "ネットのほうが\n**安いことが多い**"
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "じゃあネットで\n決まりじゃん！",
+   "say": "じゃあ、ネットで決まりじゃん！",
+   "face": "smug",
+   "pose": "point"
+  },
+  {
+   "speaker": "narr",
+   "line": "では、パソコンを落として、画面が割れたら？",
+   "face": "surprise",
+   "pose": "idle",
+   "sfx": "fail",
+   "hold": 0.2,
+   "stage": {
+    "type": "title",
+    "kicker": "もしも",
+    "title": "落として\n**画面が割れたら？**"
+   },
+   "ono": {
+    "text": "ガーン",
+    "color": "#e5484d",
+    "left": 330,
+    "top": 890
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "考えたくない\nよぉ……",
+   "say": "考えたくないよぉ……",
+   "face": "panic",
+   "pose": "panic"
+  },
+  {
+   "speaker": "narr",
+   "line": "生協のパソコンは、4年間の保証やサポートがセットになっていることが多いんです。",
+   "say": "生協のパソコンは、よねんかんの保証やサポートが、セットになっていることが多いんです。",
+   "face": "normal",
+   "pose": "point",
+   "sfx": "pop",
+   "stage": {
+    "type": "card",
+    "tag": "生協パソコンによくあるもの",
+    "title": "値段に**ふくまれている**もの",
+    "ui": "list",
+    "items": [
+     "4年間の保証",
+     "落下・水濡れの補償（自己負担あり）",
+     "大学の中の修理窓口"
+    ]
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "いちばんの違いは「壊したときの備え」。中身は生協ごとに違うので、パンフレットで確認を。",
+   "say": "いちばんの違いは、壊したときの備え。中身は生協ごとに違うので、パンフレットで確認を。",
+   "face": "think",
+   "pose": "think",
+   "sfx": "pop",
+   "stage": {
+    "type": "title",
+    "kicker": "いちばんの違い",
+    "title": "**壊したとき**の\n備え"
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "高いのには\nわけがあったじゃん",
+   "say": "高いのには、わけがあったじゃん",
+   "face": "surprise",
+   "pose": "idle",
+   "sfx": "sparkle",
+   "ono": {
+    "text": "キラーン",
+    "color": "#f5c400",
+    "left": 300,
+    "top": 880
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "保証の中身を\nくらべてね！",
+   "say": "保証の中身を、くらべてね！",
+   "face": "wink",
+   "pose": "wave",
+   "stage": {
+    "type": "end",
+    "title": "大学生のパソコンの\n「困った」を解決",
+    "note": "比べ方はブログで"
+   }
+  }
+ ]
+}

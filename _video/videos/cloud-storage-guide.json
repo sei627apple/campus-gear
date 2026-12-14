@@ -1,0 +1,116 @@
+{
+ "title": "卒業したらデータが消える？",
+ "article": "https://campus-gear.com/posts/cloud-storage-guide.html",
+ "youtube": {
+  "title": "卒業したら大学のクラウドのデータは消える？今から分けておこう",
+  "description": "大学のアカウントは、卒業するとアカウントごと削除されます。授業のものは大学のクラウド、写真など個人のものは個人のアカウントに、最初から分けておくと安心です。",
+  "tags": [
+   "クラウド",
+   "大学生",
+   "卒業"
+  ]
+ },
+ "beats": [
+  {
+   "speaker": "narr",
+   "line": "大学のクラウドに、なんでも保存している人。",
+   "face": "happy",
+   "pose": "walk",
+   "fx": "enter",
+   "stage": {
+    "type": "title",
+    "kicker": "なんでも保存",
+    "title": "**大学のクラウド**に\n全部おまかせ"
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "容量も大きくて\n便利じゃん！",
+   "say": "容量も大きくて、便利じゃん！",
+   "face": "happy",
+   "pose": "cheer"
+  },
+  {
+   "speaker": "narr",
+   "line": "でも、大学のアカウントは、卒業すると削除されます。",
+   "face": "surprise",
+   "pose": "idle",
+   "sfx": "fail",
+   "hold": 0.2,
+   "stage": {
+    "type": "title",
+    "kicker": "大学のアカウントは",
+    "title": "卒業すると\n**削除される**"
+   },
+   "ono": {
+    "text": "ガーン",
+    "color": "#e5484d",
+    "left": 330,
+    "top": 890
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "4年分の写真も\n消えちゃう……？",
+   "say": "よねんぶんの写真も、消えちゃう……？",
+   "face": "panic",
+   "pose": "panic"
+  },
+  {
+   "speaker": "narr",
+   "line": "卒業まぎわに、あわててデータを移すことになりがちです。",
+   "face": "cry",
+   "pose": "slump"
+  },
+  {
+   "speaker": "narr",
+   "line": "大事なのは、「大学のもの」と「個人のもの」を、最初から分けておくこと。",
+   "face": "normal",
+   "pose": "point",
+   "sfx": "pop",
+   "stage": {
+    "type": "card",
+    "tag": "保存する場所",
+    "title": "最初から**分けておく**",
+    "ui": "list",
+    "items": [
+     "授業のもの → 大学のクラウド",
+     "写真など → 個人のアカウント",
+     "大事なデータは外付けSSDにも"
+    ]
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "大学のルールで、私用のデータを置いてはいけないこともあります。",
+   "face": "think",
+   "pose": "think"
+  },
+  {
+   "speaker": "paso",
+   "line": "今のうちに\n分けておくじゃん！",
+   "say": "今のうちに、分けておくじゃん！",
+   "face": "sparkle",
+   "pose": "cheer",
+   "sfx": "sparkle",
+   "ono": {
+    "text": "キラーン",
+    "color": "#f5c400",
+    "left": 300,
+    "top": 880
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "卒業のとき\nあわてないでね！",
+   "say": "卒業のとき、あわてないでね！",
+   "face": "wink",
+   "pose": "wave",
+   "stage": {
+    "type": "end",
+    "title": "大学生のパソコンの\n「困った」を解決",
+    "note": "使い分けはブログで"
+   }
+  }
+ ]
+}
