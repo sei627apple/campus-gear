@@ -43,6 +43,9 @@ def stage_html(st):
             rows = ''.join(f'<div class="hr a{" now" if i == 0 else ""}" style="--d:{.25 + i * .14:.2f}s"><span>{H.escape(r)}</span><em>開く</em></div>'
                            for i, r in enumerate(st.get('rows', [])))
             ui = f'<div class="hist a" style="--d:.12s"><p class="hh">バージョン履歴</p>{rows}</div>'
+        elif st.get('ui') == 'list':
+            ui = ''.join(f'<div class="li a" style="--d:{.3 + i * .35:.2f}s"><span class="n">{i+1}</span><span>{md(x)}</span></div>'
+                         for i, x in enumerate(st.get('items', [])))
         return ((f'<p class="a pill" style="--d:0s">{md(st["tag"])}</p>' if st.get('tag') else '')
                 + f'<h2 class="a head" style="--d:.06s">{md(st["title"])}</h2>' + ui
                 + (f'<p class="a note small" style="--d:.5s">{md(st["note"])}</p>' if st.get('note') else ''))
@@ -144,6 +147,8 @@ body{background:#fff;color:#1c1c1c;font-family:"Noto Sans JP",sans-serif;overflo
 .ring{position:absolute;left:-18px;top:-14px;right:-18px;bottom:-14px;border:6px solid #e5484d;border-radius:44px;opacity:0;
   animation:ring .5s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--at) + .6s)}
 @keyframes ring{from{opacity:0;transform:scale(1.25)}to{opacity:1;transform:scale(1)}}
+.li{display:flex;align-items:flex-start;gap:24px;font-size:48px;font-weight:700;line-height:1.45;margin-bottom:30px}
+.li .n{flex:none;width:60px;height:60px;border-radius:50%;background:#f5c400;font-size:32px;display:flex;align-items:center;justify-content:center;margin-top:6px}
 .hist{border:4px solid #161616;border-radius:22px;padding:16px 0 6px;background:#fff}
 .hh{font-size:30px;font-weight:700;color:#6b6b6b;padding:0 28px 10px}
 .hr{display:flex;justify-content:space-between;align-items:center;padding:16px 28px;border-top:2px solid #ececE8;font-size:38px;font-weight:700}
@@ -179,16 +184,38 @@ body{background:#fff;color:#1c1c1c;font-family:"Noto Sans JP",sans-serif;overflo
 @keyframes dim{0%{opacity:0}6%,92%{opacity:.08}100%{opacity:0}}
 '''
 
+POSES = ('idle', 'wave', 'walk', 'panic', 'point', 'cheer', 'slump', 'think', 'shrug')
+def check(spec, where):
+    """台本のまちがいを、動画を作る前に見つける"""
+    err = []
+    beats = spec.get('beats') or []
+    if not beats: err.append('beats がありません')
+    if beats and not beats[0].get('stage'): err.append('最初の beat に stage が必要です')
+    for i, b in enumerate(beats):
+        k = f'beat {i+1}'
+        if b.get('speaker') not in ('narr', 'paso'): err.append(f'{k}: speaker は narr か paso')
+        if not b.get('line'): err.append(f'{k}: line がありません')
+        if b.get('face') and b['face'] not in P.EYES: err.append(f'{k}: face "{b["face"]}" はありません（{" ".join(P.EYES)}）')
+        if b.get('pose') and b['pose'] not in POSES: err.append(f'{k}: pose "{b["pose"]}" はありません（{" ".join(POSES)}）')
+        for x in (b.get('sfx') or '').split():
+            if x not in SFX: err.append(f'{k}: sfx "{x}" はありません（{" ".join(SFX)}）')
+        st = b.get('stage')
+        if st and st.get('type') not in ('clock', 'title', 'card', 'end'): err.append(f'{k}: stage の type は clock / title / card / end')
+        if b.get('speaker') == 'paso' and max(len(x) for x in b.get('line', '').split('\n')) > 11:
+            err.append(f'{k}: パソ助のふきだしは1行11字まで（\\n で改行）')
+    if err: raise SystemExit(f'{where}:\n  ' + '\n  '.join(err))
+
 def main(spec_path):
     spec = json.load(open(spec_path))
     name = os.path.splitext(os.path.basename(spec_path))[0]
     out = os.path.join(ROOT, 'out', name); os.makedirs(out, exist_ok=True)
     beats = spec['beats']
-    vdir = os.path.join(ROOT, 'voice', name)
+    check(spec, spec_path)
     def apath(i):
-        for ext in ('m4a', 'wav'):
-            p = os.path.join(vdir, f's{i+1:02d}.{ext}')
-            if os.path.exists(p): return p
+        for d in ('voice', 'audio'):  # voice/ はリポジトリに保存した声、audio/ は Mac で毎回作る声
+            for ext in ('m4a', 'wav'):
+                p = os.path.join(ROOT, d, name, f's{i+1:02d}.{ext}')
+                if os.path.exists(p): return p
     aud = [apath(i) for i in range(len(beats))]
     has_audio = all(aud)
     gap = spec.get('gap', 0.22)
@@ -269,7 +296,13 @@ def main(spec_path):
     open(os.path.join(out, 'index.html'), 'w').write(
         f'<!doctype html><html lang="ja"><head><meta charset="utf-8">{fonts}<style>{CSS}{P.css()}</style></head>'
         f'<body style="--total:{total}s"><div class="world">{body}</div>{script}</body></html>')
-    if '--html' in sys.argv:
+    if spec.get('youtube'):
+        y = spec['youtube']
+        txt = [y['title'], '', y.get('description', '')]
+        if spec.get('article'): txt += ['', '▼くわしくはブログで', spec['article']]
+        txt += ['', '音声：AivisSpeech（阿井田 茂／まお）', '#大学生 #パソコン #キャンパスギア']
+        open(os.path.join(out, 'youtube.txt'), 'w').write('\n'.join(txt) + '\n')
+    if '--html' in sys.argv or '--check' in sys.argv:
         print(os.path.join(out, 'index.html'), total); return
     frames = os.path.join(out, 'frames'); shutil.rmtree(frames, ignore_errors=True)
     subprocess.run(['node', os.path.join(ROOT, 'render.js'), out, str(FPS), str(total)], check=True)

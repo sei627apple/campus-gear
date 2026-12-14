@@ -1,0 +1,24 @@
+{
+ "title": "卒論の参考文献、まだ手書き？",
+ "article": "https://sei627apple.github.io/campus-gear/posts/zotero-reference-manager.html",
+ "youtube": {"title": "卒論の参考文献リスト、まだ手で書いてるの？【Zotero】", "description": "無料の文献管理ソフト「Zotero」を使うと、Wordで引用を選ぶだけで参考文献リストが自動でできます。"},
+ "beats": [
+  {"speaker": "narr", "line": "卒論の提出前日。\n参考文献リストは、まだ手書き。", "say": "卒論の提出前日。参考文献リストは、まだ手書き。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "卒論 提出前日", "title": "参考文献リスト\n**まだ手書き**"}},
+  {"speaker": "paso", "line": "あと50本…\n書式もバラバラ…", "say": "あと50本……。書式もバラバラ……", "face": "panic", "pose": "panic"},
+  {"speaker": "narr", "line": "そこへ先生から、ひとこと。", "face": "surprise", "pose": "idle", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "先生から", "title": "「書式、全部\n**そろえてね**」"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "終わった……", "face": "cry", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "そんな人に、無料の文献管理ソフト「Zotero」。", "say": "そんな人に、無料の文献管理ソフト、ゾテロ。", "face": "surprise", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "無料で使える", "title": "**Zotero**\n（ゾテロ）"}},
+  {"speaker": "narr", "line": "論文のページでボタンを押せば、情報を保存。", "say": "論文のページでボタンを押せば、情報を保存。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "Zotero でできること", "title": "集める → **引用する**", "ui": "list", "items": ["ブラウザのボタンで文献を保存", "Wordで引用を選ぶだけ", "参考文献リストが**自動**でできる"]}},
+  {"speaker": "narr", "line": "Wordで引用を選ぶと、参考文献リストまで自動でできます。", "say": "ワードで引用を選ぶと、参考文献リストまで自動でできます。", "face": "sparkle", "pose": "cheer"},
+  {"speaker": "paso", "line": "50本の手書き、\nなんだったの…", "say": "50本の手書き、なんだったの……", "face": "cry", "pose": "slump"},
+  {"speaker": "narr", "line": "書式を変えたいときも、スタイルを選び直すだけ。", "face": "surprise", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "書式を変えるときも", "title": "スタイルを\n**選び直すだけ**"}},
+  {"speaker": "paso", "line": "卒論のおとも、\n決定じゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "早めに入れて\nおこうね！", "say": "早めに入れておこうね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "始め方はブログで"}}
+ ]
+}
