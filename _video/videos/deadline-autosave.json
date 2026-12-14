@@ -1,0 +1,164 @@
+{
+ "title": "提出5分前にパソ助が固まった",
+ "voices": {
+  "narr": "男性ナレーター（落ち着いた声）",
+  "paso": "AivisSpeech まお ふつー"
+ },
+ "beats": [
+  {
+   "speaker": "narr",
+   "line": "レポート提出、5分前。",
+   "face": "normal",
+   "pose": "walk",
+   "fx": "enter",
+   "stage": {
+    "type": "clock",
+    "label": "レポート提出まで",
+    "time": "23:55",
+    "sub": "〆切 23:59"
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "よーし、\nあとは出すだけ！",
+   "say": "よーし、あとは出すだけ！",
+   "face": "happy",
+   "pose": "cheer",
+   "sfx": "pop"
+  },
+  {
+   "speaker": "narr",
+   "line": "そのとき、パソ助が固まった。",
+   "face": "freeze",
+   "pose": "idle",
+   "fx": "freeze shake",
+   "sfx": "glitch",
+   "hold": 0.5,
+   "ono": {
+    "text": "ピタッ",
+    "color": "#8fd0ff",
+    "left": 330,
+    "top": 890
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "……最後に保存したの\nいつだっけ",
+   "say": "……さいごに保存したの、いつだっけ",
+   "face": "panic",
+   "pose": "panic"
+  },
+  {
+   "speaker": "narr",
+   "line": "3時間前です。",
+   "say": "さんじかんまえです。",
+   "face": "dead",
+   "pose": "slump",
+   "sfx": "fail",
+   "hold": 0.3,
+   "stage": {
+    "type": "title",
+    "kicker": "最後に保存したのは",
+    "title": "**3時間前**",
+    "big": true
+   },
+   "ono": {
+    "text": "ガーン",
+    "color": "#e5484d",
+    "left": 330,
+    "top": 890
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "終わった……",
+   "face": "cry",
+   "pose": "slump",
+   "hold": 0.3
+  },
+  {
+   "speaker": "narr",
+   "line": "こうならないための設定を、10秒で。",
+   "say": "こうならないための設定を、じゅうびょうで。",
+   "face": "surprise",
+   "pose": "idle",
+   "sfx": "pop",
+   "stage": {
+    "type": "title",
+    "kicker": "10秒でできる",
+    "title": "**自動保存**を\nオンにする"
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "Wordの左上、「自動保存」をオン。\nファイルはOneDriveに保存。",
+   "say": "ワードの左上、自動保存をオン。ファイルは、ワンドライブに保存します。",
+   "face": "normal",
+   "pose": "point",
+   "sfx": "pop",
+   "stage": {
+    "type": "card",
+    "tag": "Word の左上",
+    "title": "「自動保存」を**オン**",
+    "ui": "autosave",
+    "note": "※Microsoft 365 が必要（大学で無料で使えることも）"
+   }
+  },
+  {
+   "speaker": "narr",
+   "line": "これで、数秒ごとに勝手に保存されます。",
+   "face": "sparkle",
+   "pose": "cheer"
+  },
+  {
+   "speaker": "paso",
+   "line": "え、ぼくが固まっても？",
+   "face": "surprise",
+   "pose": "idle"
+  },
+  {
+   "speaker": "narr",
+   "line": "大丈夫。前の状態にも戻せます。",
+   "say": "だいじょうぶ。前の状態にも、戻せます。",
+   "face": "think",
+   "pose": "think",
+   "sfx": "pop",
+   "stage": {
+    "type": "card",
+    "tag": "ファイル → 情報",
+    "title": "**バージョン履歴**から戻せる",
+    "ui": "history",
+    "rows": [
+     "今日 23:54",
+     "今日 23:41",
+     "今日 22:10"
+    ]
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "タイムマシンじゃん！",
+   "face": "sparkle",
+   "pose": "cheer",
+   "sfx": "sparkle",
+   "ono": {
+    "text": "キラーン",
+    "color": "#f5c400",
+    "left": 300,
+    "top": 880
+   }
+  },
+  {
+   "speaker": "paso",
+   "line": "みんなは今すぐ\nオンにしてね！",
+   "say": "みんなは、今すぐオンにしてね！",
+   "face": "wink",
+   "pose": "wave",
+   "stage": {
+    "type": "end",
+    "title": "大学生のパソコンの\n「困った」を解決",
+    "note": "保存して、あとで見返してね"
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+/* パソ助の動き（_pasosuke.py から自動で作られます。直接編集しないでください） */
+.ps{overflow:visible}
+.ps g{transform-box:view-box}
+.ps .ps-all{transform-origin:120px 214px}
+.ps .ps-body{transform-origin:120px 170px;animation:ps-bob 2.4s ease-in-out infinite}
+.ps .ps-head{transform-origin:120px 142px}
+.ps .ps-arm-l{transform-origin:34px 152px}
+.ps .ps-arm-r{transform-origin:206px 152px}
+.ps .ps-leg-l{transform-origin:95px 168px}
+.ps .ps-leg-r{transform-origin:145px 168px}
+.ps .ps-tail{transform-origin:178px 168px;animation:ps-tail 3s ease-in-out infinite}
+.ps .ps-blink{transform-origin:120px 72px;animation:ps-blink 3.6s linear infinite}
+.ps .ps-mo{display:none}
+.ps.talk .ps-mc{display:none}.ps.talk .ps-mo{display:inline}
+.ps .ps-spin{transform-origin:120px 74px;animation:ps-spin 1s linear infinite}
+.ps .ps-sweat{animation:ps-sweat 1.1s ease-in infinite}
+.ps .ps-arm-l{animation:ps-swayl 2.4s ease-in-out infinite}
+.ps .ps-arm-r{animation:ps-swayr 2.4s ease-in-out infinite}
+@keyframes ps-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes ps-tail{0%,100%{transform:rotate(0)}50%{transform:rotate(-5deg)}}
+@keyframes ps-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+@keyframes ps-spin{to{transform:rotate(360deg)}}
+@keyframes ps-sweat{0%{transform:translateY(-4px);opacity:0}30%{opacity:1}100%{transform:translateY(10px);opacity:0}}
+@keyframes ps-swayl{0%,100%{transform:rotate(0)}50%{transform:rotate(6deg)}}
+@keyframes ps-swayr{0%,100%{transform:rotate(0)}50%{transform:rotate(-6deg)}}
+/* 手をふる */
+.ps.pose-wave .ps-arm-r{animation:ps-wave .9s ease-in-out infinite}
+@keyframes ps-wave{0%,100%{transform:rotate(-104deg)}50%{transform:rotate(-128deg)}}
+/* 指さし（右を指す） */
+.ps.pose-point .ps-arm-r{animation:ps-point 1.6s ease-in-out infinite}
+@keyframes ps-point{0%,100%{transform:rotate(-66deg)}50%{transform:rotate(-58deg)}}
+/* ばんざい */
+.ps.pose-cheer .ps-arm-l{animation:ps-cheerl .5s ease-in-out infinite alternate}
+.ps.pose-cheer .ps-arm-r{animation:ps-cheerr .5s ease-in-out infinite alternate}
+.ps.pose-cheer .ps-all{animation:ps-jump .5s cubic-bezier(.3,0,.5,1) infinite alternate}
+@keyframes ps-cheerl{from{transform:rotate(100deg)}to{transform:rotate(124deg)}}
+@keyframes ps-cheerr{from{transform:rotate(-100deg)}to{transform:rotate(-124deg)}}
+@keyframes ps-jump{from{transform:translateY(0)}to{transform:translateY(-16px)}}
+/* あわてる */
+.ps.pose-panic .ps-arm-l{animation:ps-panl .16s linear infinite alternate}
+.ps.pose-panic .ps-arm-r{animation:ps-panr .16s linear infinite alternate}
+.ps.pose-panic .ps-all{animation:ps-shake .12s linear infinite alternate}
+.ps.pose-panic .ps-leg-l{animation:ps-stepl .2s linear infinite alternate}
+.ps.pose-panic .ps-leg-r{animation:ps-stepr .2s linear infinite alternate}
+@keyframes ps-panl{from{transform:rotate(88deg)}to{transform:rotate(128deg)}}
+@keyframes ps-panr{from{transform:rotate(-128deg)}to{transform:rotate(-88deg)}}
+@keyframes ps-shake{from{transform:translateX(-3px)}to{transform:translateX(3px)}}
+@keyframes ps-stepl{from{transform:rotate(-12deg)}to{transform:rotate(8deg)}}
+@keyframes ps-stepr{from{transform:rotate(-8deg)}to{transform:rotate(12deg)}}
+/* 歩く */
+.ps.pose-walk .ps-leg-l{animation:ps-stepl .36s ease-in-out infinite alternate}
+.ps.pose-walk .ps-leg-r{animation:ps-stepr .36s ease-in-out infinite alternate-reverse}
+.ps.pose-walk .ps-arm-l{animation:ps-swingl .36s ease-in-out infinite alternate}
+.ps.pose-walk .ps-arm-r{animation:ps-swingr .36s ease-in-out infinite alternate}
+.ps.pose-walk .ps-body{animation:ps-bob .36s ease-in-out infinite}
+@keyframes ps-swingl{from{transform:rotate(-14deg)}to{transform:rotate(18deg)}}
+@keyframes ps-swingr{from{transform:rotate(-18deg)}to{transform:rotate(14deg)}}
+/* がっくり */
+.ps.pose-slump .ps-head{transform:rotate(-3deg) translateY(7px)}
+.ps.pose-slump .ps-body{animation:none;transform:translateY(6px)}
+.ps.pose-slump .ps-arm-l{animation:none;transform:rotate(-24deg)}
+.ps.pose-slump .ps-arm-r{animation:none;transform:rotate(24deg)}
+/* 考える（右手をあごに） */
+.ps.pose-think .ps-arm-r{animation:ps-scratch .5s ease-in-out infinite alternate}
+@keyframes ps-scratch{from{transform:rotate(-118deg)}to{transform:rotate(-128deg)}}
+.ps.pose-think .ps-head{animation:ps-tilt 2.4s ease-in-out infinite}
+@keyframes ps-tilt{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(-6deg)}}
+/* 肩をすくめる */
+.ps.pose-shrug .ps-arm-l{animation:none;transform:rotate(78deg)}
+.ps.pose-shrug .ps-arm-r{animation:none;transform:rotate(-78deg)}
+.ps.pose-shrug .ps-head{transform:rotate(3deg)}
+@media (prefers-reduced-motion: reduce){ .ps *{animation:none!important} }

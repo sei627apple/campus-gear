@@ -3,6 +3,7 @@
 # _src/ の記事から posts/・index.html・about.html・sitemap.xml を作り直します。
 import json, re, glob, math, html as H
 from urllib.parse import quote, urlsplit, parse_qsl, urlencode
+import _pasosuke as PS
 BASE = "https://sei627apple.github.io/campus-gear/"
 SITE = "キャンパスギア"
 GEAR = "M23.23 13.65 L25.96 13.81 L25.96 18.19 L23.23 18.35 L22.77 19.45 L24.59 21.50 L21.50 24.59 L19.45 22.77 L18.35 23.23 L18.19 25.96 L13.81 25.96 L13.65 23.23 L12.55 22.77 L10.50 24.59 L7.41 21.50 L9.23 19.45 L8.77 18.35 L6.04 18.19 L6.04 13.81 L8.77 13.65 L9.23 12.55 L7.41 10.50 L10.50 7.41 L12.55 9.23 L13.65 8.77 L13.81 6.04 L18.19 6.04 L18.35 8.77 L19.45 9.23 L21.50 7.41 L24.59 10.50 L22.77 12.55 Z M20.20 16 A4.2 4.2 0 1 0 11.80 16 A4.2 4.2 0 1 0 20.20 16 Z"
@@ -33,6 +34,7 @@ def head(title, desc, url, ogtitle, ogtype, root, active=''):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}style.css">
+<link rel="stylesheet" href="{root}pasosuke.css">
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -103,7 +105,24 @@ def item_card(m, where):
             f'    <div class="item-links">{btns}</div>\n  </aside>')
 
 def render_items(body, where):
+    body = re.sub(r'<!--PASO (\{.*?\}) -->', lambda m: paso_card(m, where), body)
     return re.sub(r'<!--ITEM (\{.*?\}) -->', lambda m: item_card(m, where), body)
+
+# ---- マスコット「パソ助」 ----
+# 記事の中に <!--PASO {"face":"happy","say":"ひとこと"} --> と書くと、パソ助のふきだしになります。
+# face は _pasosuke.py の顔（normal happy surprise think smug wink panic sad cry sparkle proud など）。
+def paso(face='normal', pose='idle', say='', cls=''):
+    return (f'<aside class="paso {cls}" aria-label="パソ助のひとこと"><div class="paso-fig">{PS.svg(face, pose)}</div>'
+            f'<div class="paso-say"><span class="paso-name">パソ助</span><p>{say}</p></div></aside>')
+
+def paso_card(m, where):
+    try:
+        d = json.loads(m.group(1))
+    except ValueError as e:
+        raise SystemExit(f"{where}: PASO の書き方がまちがっています（{e}）\n  {m.group(0)[:120]}")
+    if d.get('face', 'normal') not in PS.EYES or not d.get('say'):
+        raise SystemExit(f"{where}: PASO には say と、正しい face が必要です\n  {m.group(0)[:120]}")
+    return paso(d.get('face', 'normal'), d.get('pose', 'idle'), H.escape(d['say']))
 
 def jdate(d): y,m,dd=d.split('-'); return f"{int(y)}年{int(m)}月{int(dd)}日"
 def dot(d): return d.replace('-', '.')
@@ -162,7 +181,7 @@ for i,p in enumerate(posts):
     pager+='</nav>\n'
     others=[q for q in posts if q is not p and q is not newer and q is not older]
     rel=sorted(others, key=lambda q:(q['cat']!=p['cat'], q['order']))[:4]
-    related='<section class="related" aria-labelledby="rel">\n  <h2 id="rel">あわせて読みたい</h2>\n  <ul>\n'+''.join(f'    <li><a href="{q["slug"]}.html">{q["title"]}</a></li>\n' for q in rel)+'  </ul>\n</section>\n'
+    related='<section class="related" aria-labelledby="rel">\n  <h2 id="rel">あわせて読みたい</h2>\n  '+paso('happy','point','最後まで読んでくれてありがとう！次はこれもおすすめだよ','paso-small')+'\n  <ul>\n'+''.join(f'    <li><a href="{q["slug"]}.html">{q["title"]}</a></li>\n' for q in rel)+'  </ul>\n</section>\n'
     upd=f'<span>更新：<time datetime="{p["updated"]}">{jdate(p["updated"])}</time></span>' if p.get('updated') else ''
     # Googleに記事の情報を伝える構造化データ（記事・パンくず）
     org={"@type":"Organization","name":SITE,"url":BASE}
@@ -225,9 +244,12 @@ idx=idx.replace('</head>', '<script type="application/ld+json">'+json.dumps({"@c
 idx+=f'''
 <main id="main">
 <div class="wrap">
-  <div class="hero">
+  <div class="hero hero-paso">
+    <div>
     <h1>大学生のPC・ガジェット・デザインのメモ</h1>
     <p>パソコンの選び方や便利な使い方、レポートや発表で使えるちょっとしたコツを書いています。</p>
+    </div>
+    <div class="hero-fig" aria-hidden="true"><p class="hero-bub">パソコンの「困った」、<br>いっしょに解決しよ！</p>{PS.svg('happy','wave')}</div>
   </div>
   <div class="tools">
     <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="記事をさがす（例：PDF、バックアップ）" aria-label="記事を検索"></label>
@@ -252,6 +274,15 @@ about+='''
   <div class="body">
   <p>キャンパスギアは、PCやガジェット、デザインが好きな大学生が書いているブログです。パソコンの選び方や便利な使い方、レポートや発表で使えるちょっとしたコツなど、大学生活で役に立ちそうなことを書いています。</p>
   <p>内容の間違いや、わかりにくいところがあれば直していきます。</p>
+  <h2>マスコットのパソ助</h2>
+  '''+paso('happy','wave','ぼく、パソ助！記事のところどころで、ひとこと話しかけるね','paso-big')+'''
+  <table>
+    <tr><th>名前</th><td>パソ助（パソすけ）</td></tr>
+    <tr><th>正体</th><td>大学生といっしょに暮らすノートパソコン。しっぽは電源ケーブル</td></tr>
+    <tr><th>好きなもの</th><td>充電100%、自動保存、きれいにそろった見出し</td></tr>
+    <tr><th>苦手なもの</th><td>レポート提出前のフリーズ、キーボードにこぼれるコーヒー</td></tr>
+    <tr><th>口ぐせ</th><td>「〜じゃん！」</td></tr>
+  </table>
   <h2>広告について</h2>
   <p>このブログでは、もしもアフィリエイトなどのアフィリエイトプログラムを利用して、Amazon、楽天市場、Yahoo!ショッピングなどの商品やサービスを紹介することがあります。紹介しているリンクから商品が購入されると、運営者に報酬が入ることがあります。</p>
   <p>このサイトはアフィリエイト広告（Amazonアソシエイト含む）を掲載しています。Amazonのアソシエイトとして、キャンパスギアは適格販売により収入を得ています。</p>
@@ -269,6 +300,23 @@ about+='''
 </main>
 '''+foot('./', cats)
 open('about.html','w').write(about)
+
+open('pasosuke.css','w').write('/* パソ助の動き（_pasosuke.py から自動で作られます。直接編集しないでください） */'+PS.css('.ps'))
+nf=head(f"ページが見つかりません | {SITE}", "お探しのページは見つかりませんでした。", BASE+"404.html", "ページが見つかりません", 'website', '/campus-gear/')
+nf=nf.replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta name="robots" content="noindex">',1)
+nf+=f'''
+<main id="main">
+<div class="wrap">
+<div class="nf">
+  {PS.svg('freeze','idle')}
+  <h1>ページが見つかりません</h1>
+  <p>パソ助が固まってしまいました……。<br>ページが移動したか、URLがまちがっているかもしれません。</p>
+  <p><a class="nf-btn" href="/campus-gear/">記事一覧へ戻る</a></p>
+</div>
+</div>
+</main>
+'''+foot('/campus-gear/', cats)
+open('404.html','w').write(nf)
 
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
 sm+=f'  <url><loc>{BASE}</loc></url>\n  <url><loc>{BASE}about.html</loc></url>\n'

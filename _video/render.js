@@ -13,7 +13,7 @@ const fs = require('fs');
   fs.mkdirSync(dir + '/frames', { recursive: true });
   const n = Math.ceil(fps * total);
   for (let f = 0; f < n; f++) {
-    await p.evaluate(t => document.getAnimations().forEach(a => (a.currentTime = t)), (f * 1000) / fps);
+    await p.evaluate(t => { document.getAnimations().forEach(a => (a.currentTime = t)); if (window.__tick) window.__tick(t); }, (f * 1000) / fps);
     await p.screenshot({ path: `${dir}/frames/${String(f).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 92 });
   }
   await b.close();
