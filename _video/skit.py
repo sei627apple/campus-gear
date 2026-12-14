@@ -71,6 +71,12 @@ def make_sfx(out):
                             f"aevalsrc='{e}':s=48000:d={SFX_LEN[k]}", p], check=True)
     return d
 
+def level(path, target=-17.0):
+    """セリフごとの音量をそろえるための倍率（平均音量を target dB に）"""
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', path, '-af', 'volumedetect', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    m = re.search(r'mean_volume: (-?[\d.]+) dB', r)
+    return round(10 ** ((target - float(m.group(1))) / 20), 3) if m else 1.0
+
 def envelope(path, fps):
     """口パク用：1コマごとの声の大きさ（0〜1）"""
     raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'],
@@ -275,7 +281,7 @@ def main(spec_path):
     ins, flt, n = [], [], 0
     for i, b in enumerate(beats):
         clips = []
-        if aud[i]: clips.append((aud[i], b['_at'] + 0.12, 1.0))
+        if aud[i]: clips.append((aud[i], b['_at'] + 0.12, level(aud[i])))
         for s in (b.get('sfx') or '').split():
             clips.append((os.path.join(sd, f'{s}.wav'), b['_at'] + (0.02 if s != 'sparkle' else 0.2), 0.5))
         for p, at, vol in clips:
