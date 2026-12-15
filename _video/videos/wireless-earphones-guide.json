@@ -1,0 +1,24 @@
+{
+ "title": "授業のあと、イヤホンをつなぎ直す毎日",
+ "article": "https://campus-gear.com/posts/wireless-earphones-guide.html",
+ "youtube": {"title": "授業のあと、毎回イヤホンつなぎ直してる？【マルチポイント】", "description": "マルチポイント対応のワイヤレスイヤホンなら、スマホとパソコンに同時につないでおけます。大学生のイヤホンの選び方はブログで。", "tags": ["ワイヤレスイヤホン", "大学生", "オンライン授業"]},
+ "beats": [
+  {"speaker": "narr", "line": "オンライン授業が終わった。\nさあ、スマホで音楽を聴こう。", "say": "オンライン授業が終わった。さあ、スマホで音楽を聴こう。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "オンライン授業のあと", "title": "スマホで\n**音楽を聴きたい**"}},
+  {"speaker": "paso", "line": "あれ？イヤホンから\n音が出ない…", "say": "あれ？イヤホンから音が出ない……", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "イヤホンは、まだパソコンにつながったまま。", "face": "surprise", "pose": "idle", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "いつものこと", "title": "Bluetoothを\n**つなぎ直し**"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "毎回これ…\nめんどくさい…", "say": "毎回これ……めんどくさい……", "face": "cry", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "そんなときは、マルチポイント対応のイヤホン。", "face": "surprise", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "イヤホンを選ぶなら", "title": "**マルチポイント**\n対応"}},
+  {"speaker": "narr", "line": "スマホとパソコン、2台に同時につないでおけます。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "マルチポイントでできること", "title": "2台に**同時接続**", "ui": "list", "items": ["スマホとパソコンにつないでおける", "スマホで再生すると**切り替わる**", "つなぎ直しの手間がない"]}},
+  {"speaker": "narr", "line": "パソコンのあと、スマホで再生すれば、そのまま切り替わります。", "face": "sparkle", "pose": "cheer"},
+  {"speaker": "paso", "line": "つなぎ直し、\nいらないじゃん！", "say": "つなぎ直し、いらないじゃん！", "face": "surprise", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "narr", "line": "対応しているかは、商品ページの「2台同時接続」で確認できます。", "say": "対応しているかは、商品ページの、2台同時接続、で確認できます。", "face": "normal", "pose": "idle",
+   "stage": {"type": "title", "kicker": "確かめかた", "title": "「2台同時接続」\nの表記を**見る**"}},
+  {"speaker": "paso", "line": "選ぶときに\n見てみよう！", "say": "選ぶときに見てみよう！", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "選び方はブログで"}}
+ ]
+}
