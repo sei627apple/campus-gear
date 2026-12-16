@@ -1,0 +1,24 @@
+{
+ "title": "iPadで授業ノート、ペンが届いたのに…",
+ "article": "https://campus-gear.com/posts/ipad-pencil-paperlike-film.html",
+ "youtube": {"title": "iPadのペン、買ったのに使えない…？【Apple Pencil】", "description": "Apple Pencilは、iPadのモデルごとに使えるものが決まっています。買う前に「設定」→「一般」→「情報」でモデル名を確認しましょう。ペーパーライクフィルムの選び方もブログで。", "tags": ["iPad", "ApplePencil", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "iPadで授業ノートを取りたい。\nペンを買ってみた。", "say": "アイパッドで授業ノートを取りたい。ペンを買ってみた。", "face": "happy", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "新学期に向けて", "title": "iPadで\n**手書きノート**"}},
+  {"speaker": "paso", "line": "これで紙の\nノートとお別れ！", "say": "これで紙のノートとお別れ！", "face": "sparkle", "pose": "cheer"},
+  {"speaker": "narr", "line": "ところが、iPadとつながらない。", "say": "ところが、アイパッドとつながらない。", "face": "surprise", "pose": "idle", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "まさかの", "title": "ペンが\n**つながらない**"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "え、こわれてる…？", "face": "cry", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "じつはApple Pencilは、iPadのモデルごとに使えるものが決まっています。", "say": "じつはアップルペンシルは、アイパッドのモデルごとに使えるものが決まっています。", "face": "surprise", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "知っておきたい", "title": "使えるペンは\n**モデルで決まる**"}},
+  {"speaker": "narr", "line": "買う前に、自分のiPadのモデル名を確認しましょう。", "say": "買う前に、自分のアイパッドのモデル名を確認しましょう。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "モデル名の調べかた", "title": "設定 → **一般** → 情報", "ui": "list", "items": ["「設定」を開く", "「一般」→「情報」", "「機種名」を**確認**"]}},
+  {"speaker": "narr", "line": "世代やチップ名まで見て、対応しているペンを選びます。", "face": "normal", "pose": "idle"},
+  {"speaker": "paso", "line": "名前、ちゃんと\n見てなかったじゃん！", "say": "名前、ちゃんと見てなかったじゃん！", "face": "surprise", "pose": "panic"},
+  {"speaker": "narr", "line": "書き心地が気になるなら、ペーパーライクフィルムも。", "face": "think", "pose": "idle",
+   "stage": {"type": "title", "kicker": "もうひとつ", "title": "紙みたいに書ける\n**フィルム**"}},
+  {"speaker": "paso", "line": "これで手書き\nノート、できる！", "say": "これで手書きノート、できる！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "買う前に\n確認しようね！", "say": "買う前に確認しようね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "選び方はブログで"}}
+ ]
+}
