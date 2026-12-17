@@ -1,0 +1,24 @@
+{
+ "title": "モニターにつないだのに映らない",
+ "article": "https://campus-gear.com/posts/usb-c-cable-guide.html",
+ "youtube": {"title": "USB-Cでつないだのに映らない…ケーブルが原因かも【大学生】", "description": "USB-Cケーブルは、見た目が同じでも充電・データ転送・映像出力の対応がちがいます。モニターに映すなら映像出力対応のケーブルを。選び方はブログで。", "tags": ["USB-C", "大学生", "ガジェット"]},
+ "beats": [
+  {"speaker": "narr", "line": "新しいモニターが届いた。\nUSB-Cでつなごう。", "say": "新しいモニターが届いた。ユーエスビーシーでつなごう。", "face": "happy", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "一人暮らしの部屋で", "title": "モニターに\n**つないでみる**"}},
+  {"speaker": "paso", "line": "スマホのケーブルで\nつないじゃえ！", "say": "スマホのケーブルでつないじゃえ！", "face": "smug", "pose": "point"},
+  {"speaker": "narr", "line": "ところが、画面は真っ暗なまま。", "face": "surprise", "pose": "idle", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "あれ？", "title": "画面が\n**映らない**"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "こわれてる…？\nせっかく買ったのに…", "say": "こわれてる……？せっかく買ったのに……", "face": "cry", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "USB-Cケーブルは、形が同じでも中身がちがいます。", "say": "ユーエスビーシーケーブルは、形が同じでも中身がちがいます。", "face": "surprise", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "じつは", "title": "USB-Cケーブルは\n**どれも同じじゃない**"}},
+  {"speaker": "narr", "line": "見るところは、充電のW数、データの速さ、映像出力の3つです。", "say": "見るところは、充電のワット数、データの速さ、映像出力の3つです。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "ケーブルで見るところ", "title": "**3つ**を確認", "ui": "list", "items": ["充電の**W数**", "データ転送の**速さ**", "**映像出力**に対応しているか"]}},
+  {"speaker": "narr", "line": "充電用のケーブルは、映像が出ないものが多いんです。", "face": "think", "pose": "think"},
+  {"speaker": "paso", "line": "ケーブルの\nせいだったの！？", "say": "ケーブルのせいだったの！？", "face": "surprise", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "なるほど", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "narr", "line": "モニターに映すなら、「映像出力対応」と書かれたケーブルを選びましょう。", "say": "モニターに映すなら、映像出力対応、と書かれたケーブルを選びましょう。", "face": "normal", "pose": "idle",
+   "stage": {"type": "title", "kicker": "選びかた", "title": "「映像出力対応」\nを**確認**"}},
+  {"speaker": "paso", "line": "パソコンとモニターの\n対応も見るじゃん！", "say": "パソコンとモニターの対応も見るじゃん！", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "選び方はブログで"}}
+ ]
+}
