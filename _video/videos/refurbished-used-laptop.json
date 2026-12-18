@@ -1,0 +1,24 @@
+{
+ "title": "安い中古パソコン、大丈夫？",
+ "article": "https://campus-gear.com/posts/refurbished-used-laptop.html",
+ "youtube": {"title": "安い中古パソコンで大丈夫？大学生が買う前に見るところ【整備済み品】", "description": "中古・整備済みのノートパソコンは、Windows 11が入っているか、メモリ、バッテリーの状態、保証と返品の期間を確認してから買いましょう。くわしくはブログで。", "tags": ["中古パソコン", "大学生", "ノートパソコン"]},
+ "beats": [
+  {"speaker": "narr", "line": "入学前のパソコン選び。\nネットで安い中古を見つけた。", "face": "happy", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "入学の準備で", "title": "安い中古パソコンを\n**見つけた**"}},
+  {"speaker": "paso", "line": "こんなに安いなら\nこれでいいじゃん！", "face": "smug", "pose": "point"},
+  {"speaker": "narr", "line": "よく見ると、Windows 10のまま。メモリは4GBでした。", "say": "よく見ると、ウィンドウズテンのまま。メモリは4ギガバイトでした。", "face": "surprise", "pose": "idle", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "あれ？", "title": "Windows 10で\n**メモリ4GB**"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "安いのには\nわけがあった…", "face": "cry", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "中古や整備済み品は、1台ずつ状態がちがいます。", "face": "think", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "じつは", "title": "中古は\n**1台ずつちがう**"}},
+  {"speaker": "narr", "line": "買う前に、この4つを確認しましょう。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "買う前に見るところ", "title": "**4つ**を確認", "ui": "list", "items": ["**Windows 11**が入っているか", "メモリは**16GB**くらい", "**バッテリー**の状態", "**保証と返品**の期間"]}},
+  {"speaker": "narr", "line": "Windows 10は、2025年10月にサポートが終わっています。", "say": "ウィンドウズテンは、2025年10月にサポートが終わっています。", "face": "surprise", "pose": "think"},
+  {"speaker": "paso", "line": "値段だけで\n選んじゃダメじゃん！", "face": "surprise", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "なるほど", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "narr", "line": "いちばん安心なのは、メーカーが保証を付けた整備済み品です。", "face": "normal", "pose": "idle",
+   "stage": {"type": "title", "kicker": "選びかた", "title": "**メーカー整備済み品**\nが安心"}},
+  {"speaker": "paso", "line": "Officeは大学で\nもらえるか調べる！", "say": "オフィスは大学でもらえるか調べる！", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "選び方はブログで"}}
+ ]
+}
