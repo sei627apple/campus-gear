@@ -1,0 +1,24 @@
+{
+ "title": "プリンター、買わなきゃダメ？",
+ "article": "https://campus-gear.com/posts/printer-vs-convenience-print.html",
+ "youtube": {"title": "大学生にプリンターっている？コンビニプリントで足りるかも", "description": "印刷が月に数回なら、学内の印刷とコンビニプリントで十分です。WordはPDFにしてから登録し、期限内に早めに印刷しましょう。くわしくはブログで。", "tags": ["大学生", "プリンター", "コンビニプリント"]},
+ "beats": [
+  {"speaker": "narr", "line": "入学の準備中。\nプリンターも買うべき？", "face": "think", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "入学の準備で", "title": "プリンターも\n**買うべき？**"}},
+  {"speaker": "paso", "line": "レポートとか\n印刷しそうじゃん！", "face": "smug", "pose": "point"},
+  {"speaker": "narr", "line": "でも、部屋はせまい。たまにしか使わないと、インクが乾くことも。", "face": "surprise", "pose": "idle", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "あれ？", "title": "置き場所も\n**インク代**も…"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "どうすれば\nいいの…", "face": "sad", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "課題はデータで出す授業が多く、紙で出す機会はそれほど多くありません。", "face": "normal", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "じつは", "title": "印刷が月に数回なら\n**なくても大丈夫**"}},
+  {"speaker": "narr", "line": "学内の印刷とコンビニプリントで十分です。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "コンビニプリントのコツ", "title": "**3つ**を覚えておく", "ui": "list", "items": ["**会員登録なし**でも使える", "Wordは**PDF**にしてから登録", "**期限**があるので早めに印刷"]}},
+  {"speaker": "paso", "line": "コンビニで\n刷れるじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "なるほど", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "narr", "line": "毎週たくさん印刷するなら、インク代の安いインクタンク型を考えましょう。", "face": "think", "pose": "idle",
+   "stage": {"type": "title", "kicker": "たくさん刷るなら", "title": "**インクタンク型**\nが候補"}},
+  {"speaker": "paso", "line": "まずは使って\nみてからだね！", "face": "happy", "pose": "point"},
+  {"speaker": "narr", "line": "少しのスキャンなら、スマホでもできます。", "face": "happy", "pose": "idle"},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "選び方はブログで"}}
+ ]
+}
