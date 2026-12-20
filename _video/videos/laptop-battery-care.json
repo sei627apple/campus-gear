@@ -1,0 +1,24 @@
+{
+ "title": "バッテリー、すぐ切れるようになった？",
+ "article": "https://campus-gear.com/posts/laptop-battery-care.html",
+ "youtube": {"title": "充電つなぎっぱなし、大丈夫？ノートパソコンのバッテリーを長持ちさせる設定", "description": "ノートパソコンのバッテリーは、100%のまま長くおく・熱・0%まで使い切ることで弱りやすくなります。充電の上限を80%くらいにする設定を使いましょう。くわしくはブログで。", "tags": ["大学生", "ノートパソコン", "バッテリー"]},
+ "beats": [
+  {"speaker": "narr", "line": "大学3年生。授業の途中で\nパソコンの充電が切れそう。", "face": "panic", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "授業の途中で", "title": "充電が\n**のこり5%**"}},
+  {"speaker": "paso", "line": "1年生のときは\n1日もったじゃん！", "face": "surprise", "pose": "panic"},
+  {"speaker": "narr", "line": "家ではいつも、充電器をつなぎっぱなしでした。", "face": "think", "pose": "idle", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "原因は？", "title": "いつも\n**100%のまま**"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "満タンが安心だと\n思ってた…", "face": "cry", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "バッテリーは、使い方で弱るスピードが変わります。", "face": "think", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "じつは", "title": "使い方で\n**長持ちする**"}},
+  {"speaker": "narr", "line": "気をつけたいのは、この3つです。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "バッテリーを長持ちさせる", "title": "**3つ**のコツ", "ui": "list", "items": ["**100%のまま**長くおかない", "**熱いところ**で使わない", "**0%近く**まで使い切らない"]}},
+  {"speaker": "narr", "line": "つなぎっぱなしなら、充電を80%くらいで止める設定を使います。", "face": "normal", "pose": "idle",
+   "stage": {"type": "title", "kicker": "設定", "title": "充電の上限を\n**80%**に"}},
+  {"speaker": "paso", "line": "そんな設定\nあったんじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "なるほど", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "narr", "line": "Macは充電上限、Windowsはメーカーのアプリなどで設定します。", "say": "マックは充電上限、ウィンドウズはメーカーのアプリなどで設定します。", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "布団の上で使うのも\nやめるじゃん！", "face": "proud", "pose": "point"},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "設定のしかたはブログで"}}
+ ]
+}
