@@ -1,0 +1,24 @@
+{
+ "title": "Macを買ったら、まずこれ",
+ "article": "https://campus-gear.com/posts/mac-first-setup.html",
+ "youtube": {"title": "新しいMac、届いてすぐ使ってない？大学生が最初にやる設定", "description": "Macが届いたら、アップデートと「Macを探す」をオンにすることから始めましょう。拡張子の表示やバックアップの設定もブログで紹介しています。", "tags": ["大学生", "Mac", "新生活"]},
+ "beats": [
+  {"speaker": "narr", "line": "春から大学1年生。\n新しいMacが届きました。", "say": "春から大学1年生。新しいマックが届きました。", "face": "sparkle", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "入学前", "title": "新しい\n**Mac**が届いた"}},
+  {"speaker": "paso", "line": "さっそく\n使うじゃん！", "face": "happy", "pose": "cheer"},
+  {"speaker": "narr", "line": "ところが、図書館にMacを置き忘れてしまいました。", "say": "ところが、図書館にマックを置き忘れてしまいました。", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "数日後", "title": "Macを\n**置き忘れた**"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "どこにあるか\nわからない…", "face": "cry", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "「Macを探す」は、なくしてからではオンにできません。", "say": "マックを探すは、なくしてからではオンにできません。", "face": "think", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "じつは", "title": "なくす前に\n**オンにする**"}},
+  {"speaker": "narr", "line": "Macが届いたら、まずこの4つを済ませます。", "say": "マックが届いたら、まずこの4つを済ませます。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "Macを買ったら最初に", "title": "**4つ**の設定", "ui": "list", "items": ["**macOS**のアップデート", "**Macを探す**をオン", "**FileVault**を確認", "**Touch ID**を登録"]}},
+  {"speaker": "paso", "line": "最初にやれば\nよかったじゃん！", "face": "surprise", "pose": "panic"},
+  {"speaker": "narr", "line": "ファイルの拡張子も表示しておくと、WordとPDFを見分けやすくなります。", "say": "ファイルの拡張子も表示しておくと、ワードとピーディーエフを見分けやすくなります。", "face": "normal", "pose": "idle",
+   "stage": {"type": "title", "kicker": "提出のまちがい防止", "title": "**.docx** と **.pdf**\nを見分ける"}},
+  {"speaker": "paso", "line": "提出ミスも\nへるじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "なるほど", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "narr", "line": "どれもシステム設定から数分でできます。", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "設定のしかたはブログで"}}
+ ]
+}
