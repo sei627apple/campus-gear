@@ -1,4 +1,4 @@
 {
   "_説明": "Google AdSense に申し込むと「サイト運営者ID」（ca-pub- で始まる番号）がもらえます。それを adsense_id に貼って python3 _build.py を実行すると、全ページに広告のコードが入り、ads.txt も作られ、プライバシーポリシーにも AdSense の説明が自動で追加されます。空のままなら広告は出ません。",
-  "adsense_id": ""
+  "adsense_id": "ca-pub-4410044838831100"
 }
