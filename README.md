@@ -11,7 +11,8 @@
 | `posts/` | 組み立てられた記事ページ（自動で作られるので直接いじらない） |
 | `index.html` / `about.html` / `sitemap.xml` | トップページなど（自動で作られる） |
 | `style.css` | デザイン（色・文字の大きさなど） |
-| `favicon.svg` | ロゴマーク |
+| `favicon.svg` | ロゴマーク（ファビコンの元データ） |
+| `favicon.ico` / `favicon-192.png` / `apple-touch-icon.png` | ファビコンのPNG・ICO版（Google検索やiPhoneのホーム画面用） |
 | `_affiliate.json` | アフィリエイトの設定（もしもアフィリエイトのリンクを貼る場所） |
 | `_automation/` | 自動運営のルール・記事ネタ・運用ログ |
 

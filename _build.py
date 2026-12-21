@@ -20,7 +20,10 @@ def head(title, desc, url, ogtitle, ogtype, root, active=''):
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
+<link rel="icon" href="{root}favicon.ico" sizes="48x48">
 <link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="{root}apple-touch-icon.png">
 <meta name="theme-color" content="#ffffff">
 <meta name="google-site-verification" content="px3PQoKTtbqM-c-VHl2T7kXuzPvQNFVLgsJrkCguZck">
 <meta name="google-site-verification" content="N_dPGihrKOMEiszY5kCBB9Pzj89CIzlNzmTGXrkW3EQ">
