@@ -13,6 +13,7 @@
 | `style.css` | デザイン（色・文字の大きさなど） |
 | `favicon.svg` | ロゴマーク（ファビコンの元データ） |
 | `favicon.ico` / `favicon-192.png` / `apple-touch-icon.png` | ファビコンのPNG・ICO版（Google検索やiPhoneのホーム画面用） |
+| `_ads.json` | Google AdSense の設定（サイト運営者IDを貼る場所） |
 | `_affiliate.json` | アフィリエイトの設定（もしもアフィリエイトのリンクを貼る場所） |
 | `_automation/` | 自動運営のルール・記事ネタ・運用ログ |
 
@@ -55,6 +56,15 @@
 ```
 
 最初はふつうの検索リンクです。もしもアフィリエイトで各ショップと提携したら、管理画面で作ったリンク（`https://af.moshimo.com/` で始まるもの）を `_affiliate.json` に1本ずつ貼って `python3 _build.py` を実行すると、全部のカードが広告リンクに切り替わります。
+
+## Google AdSense（バナー広告）
+
+1. [Google AdSense](https://adsense.google.com/) に申し込み、「サイト運営者ID」（`ca-pub-` で始まる番号）をもらう
+2. `_ads.json` の `adsense_id` にそのIDを貼って `python3 _build.py` を実行し、Commit・Push する
+   - 全ページ（404ページ以外）に AdSense のコードが入り、`ads.txt` が作られ、プライバシーポリシーに AdSense の説明が追加されます
+3. AdSense の管理画面でサイトの審査をリクエストする。合格したら、管理画面の「自動広告」をオンにすると広告が出ます
+
+`adsense_id` を空に戻してビルドすると、広告のコードと `ads.txt` は消えます。
 
 ## 自動運営
 
