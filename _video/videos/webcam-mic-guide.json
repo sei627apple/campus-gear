@@ -1,0 +1,24 @@
+{
+ "title": "Web面接の画面、顔が暗い…",
+ "article": "https://campus-gear.com/posts/webcam-mic-guide.html",
+ "youtube": {"title": "Web面接で顔が暗い…カメラを買う前に試すこと【大学生の就活】", "description": "Web面接で顔が暗いときは、カメラを買う前に、光の向きとカメラの高さを直してみましょう。Webカメラとマイクの選び方はブログで。", "tags": ["Web面接", "就活", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "明日は、はじめてのWeb面接。\nカメラを試してみます。", "say": "明日は、はじめてのウェブ面接。カメラを試してみます。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "面接の前の日", "title": "はじめての\n**Web面接**"}},
+  {"speaker": "paso", "line": "え、ぼくの顔\n暗すぎない！？", "say": "え、ぼくの顔、暗すぎない！？", "face": "surprise", "pose": "panic"},
+  {"speaker": "narr", "line": "しかも、上から見下ろすような映り方です。", "face": "panic", "pose": "idle", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "画面を見ると", "title": "顔が暗くて\n**見下ろしてる**"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "カメラ、\n買わなきゃ…？", "say": "カメラ、買わなきゃ……？", "face": "cry", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "買う前に、置き方を直してみましょう。", "face": "think", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "ちょっと待って", "title": "買う前に\n**置き方**を直す"}},
+  {"speaker": "narr", "line": "光は前から。カメラは目の高さにします。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "Web面接の映りをよくする", "title": "**お金をかけない**コツ", "ui": "list", "items": ["窓や照明の**ほうを向く**", "台に乗せて**目の高さ**に", "話すときは**レンズを見る**"]}},
+  {"speaker": "paso", "line": "顔、ちゃんと\n見えるじゃん！", "say": "顔、ちゃんと見えるじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "narr", "line": "買い足すなら、カメラより先に、マイク付きイヤホンがおすすめです。", "face": "normal", "pose": "idle",
+   "stage": {"type": "title", "kicker": "買い足すなら", "title": "カメラより先に\n**声**を整える"}},
+  {"speaker": "narr", "line": "本番と同じアプリで、前もって試しておきましょう。", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "よし、もう一回\n練習じゃん！", "say": "よし、もう一回、練習じゃん！", "face": "proud", "pose": "point"},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "カメラとマイクの選び方はブログで"}}
+ ]
+}
