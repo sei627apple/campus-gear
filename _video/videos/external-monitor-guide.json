@@ -1,0 +1,22 @@
+{
+ "title": "レポート中、画面の行ったり来たり…",
+ "article": "https://campus-gear.com/posts/external-monitor-guide.html",
+ "youtube": {"title": "レポート中、資料とWordを行ったり来たりしてない？【モニター選び】", "description": "資料を見ながらレポートを書くなら、モニターがあると楽になります。最初の1台の目安と、買う前に確認することを紹介します。", "tags": ["モニター", "レポート", "一人暮らし"]},
+ "beats": [
+  {"speaker": "narr", "line": "資料を見ながら、\nレポートを書いています。", "say": "資料を見ながら、レポートを書いています。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "一人暮らしの部屋で", "title": "資料を見ながら\n**レポート**"}},
+  {"speaker": "paso", "line": "資料、Word、\n資料、Word…", "say": "資料、ワード、資料、ワード……", "face": "panic", "pose": "panic"},
+  {"speaker": "paso", "line": "あれ、どこまで\n読んだっけ？", "say": "あれ、どこまで読んだっけ？", "face": "cry", "pose": "slump", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "narr", "line": "そんな作業が増えたら、モニターの出番です。", "face": "think", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "見比べる作業が多いなら", "title": "画面を\n**もう1つ**"}},
+  {"speaker": "paso", "line": "でも、部屋に\n置けるかな？", "say": "でも、部屋に置けるかな？", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "最初の1台は、24インチくらいのフルHDが目安です。", "say": "最初の一台は、二十四インチくらいの、フルエイチディーが目安です。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "モニターを買う前に", "title": "**確認すること**", "ui": "list", "items": ["大きさは**24インチくらい**", "机の**幅と奥行き**を測る", "パソコンの**映像の出口**を見る"]}},
+  {"speaker": "narr", "line": "USB-Cは、映像を出せないものもあるので注意です。", "say": "ユーエスビーシーは、映像を出せないものもあるので注意です。", "face": "surprise", "pose": "idle"},
+  {"speaker": "paso", "line": "同じ形なのに！？", "face": "surprise", "pose": "panic"},
+  {"speaker": "narr", "line": "買う前に、パソコンの仕様表を見ておきましょう。", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "並べて見ると\n楽じゃん！", "say": "並べて見ると、楽じゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "モニターの選び方はブログで"}}
+ ]
+}
