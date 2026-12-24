@@ -1,0 +1,22 @@
+{
+ "title": "文系のパソコン、なんでもいい？",
+ "article": "https://campus-gear.com/posts/humanities-laptop-guide.html",
+ "youtube": {"title": "文系だからパソコンはなんでもいい、と思ってない？【大学生】", "description": "文系の大学生のノートパソコンは、メモリ16GBが目安です。買う前に、大学の案内でOSの指定も確認しましょう。", "tags": ["ノートパソコン", "文系", "新入生"]},
+ "beats": [
+  {"speaker": "narr", "line": "春から大学生。\nパソコンを選んでいます。", "say": "春から大学生。パソコンを選んでいます。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "文系の新入生", "title": "パソコン\n**どれにする？**"}},
+  {"speaker": "paso", "line": "文系だし、\nなんでもいいか！", "say": "文系だし、なんでもいいか！", "face": "smug", "pose": "shrug"},
+  {"speaker": "narr", "line": "でも、大学の案内を見ると…", "say": "でも、大学の案内を見ると……", "face": "think", "pose": "think"},
+  {"speaker": "paso", "line": "えっ、Macは\n使えないの！？", "say": "えっ、マックは使えないの！？", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "narr", "line": "文系でも、OSが決まっている大学があります。", "say": "文系でも、オーエスが決まっている大学があります。", "face": "surprise", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "買う前に", "title": "大学の案内を\n**確認**"}},
+  {"speaker": "paso", "line": "じゃあ、性能は\nどうするの？", "say": "じゃあ、性能はどうするの？", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "メモリは16GB。CPUは真ん中のクラスで足ります。", "say": "メモリは十六ギガ。シーピーユーは、真ん中のクラスで足ります。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "文系のパソコン選び", "title": "**見るところ**", "ui": "list", "items": ["大学の**OSの指定**", "メモリは**16GB**", "重さは**1.3kgくらいまで**"]}},
+  {"speaker": "narr", "line": "残りの予算は、軽さとバッテリーに回しましょう。", "face": "happy", "pose": "point"},
+  {"speaker": "narr", "line": "毎日持ち歩くものだからです。", "face": "normal", "pose": "idle"},
+  {"speaker": "paso", "line": "見るところ、\n少ないじゃん！", "say": "見るところ、少ないじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "文系のパソコン選びはブログで"}}
+ ]
+}
