@@ -1,0 +1,22 @@
+{
+ "title": "Macのレポート、そのまま出さないで",
+ "article": "https://campus-gear.com/posts/mac-word-excel-guide.html",
+ "youtube": {"title": "Macで書いたレポート、先生が開けない？提出前の確認【Pages】", "description": "Pagesのファイルは、そのままではWindowsのWordで開けません。WordかPDFに書き出して、開き直してから提出しましょう。Mac版ExcelとWindows版のちがいもブログで紹介しています。", "tags": ["大学生", "Mac", "レポート"]},
+ "beats": [
+  {"speaker": "narr", "line": "Macで、はじめてのレポートを書き上げました。", "say": "マックで、はじめてのレポートを書き上げました。", "face": "sparkle", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "大学1年生", "title": "はじめての\n**レポート**"}},
+  {"speaker": "paso", "line": "あとは\n出すだけじゃん！", "face": "happy", "pose": "cheer"},
+  {"speaker": "narr", "line": "ところが、先生から「ファイルが開けません」と連絡が来ました。", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.2,
+   "stage": {"type": "title", "kicker": "次の日", "title": "ファイルが\n**開けません**"}, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "ちゃんと\n書いたのに…", "face": "cry", "pose": "slump", "hold": 0.3},
+  {"speaker": "narr", "line": "Pagesのファイルは、WindowsのWordでは開けません。", "say": "ページズのファイルは、ウィンドウズのワードでは開けません。", "face": "think", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "じつは", "title": "**.pages** は\nWordで開けない"}},
+  {"speaker": "paso", "line": "そうなの！？", "face": "surprise", "pose": "panic"},
+  {"speaker": "narr", "line": "ファイルメニューの「書き出す」で、WordかPDFにします。", "say": "ファイルメニューの、書き出す、で、ワードかピーディーエフにします。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "提出する前に", "title": "**書き出す**手順", "ui": "list", "items": ["**ファイル**メニューを開く", "**書き出す**を選ぶ", "**Word**か**PDF**を選ぶ", "**開き直して**確認"]}},
+  {"speaker": "paso", "line": "これなら\nすぐできるじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "なるほど", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "narr", "line": "出す前に一度開いて、見た目のくずれも確認しましょう。", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "くわしくはブログで"}}
+ ]
+}
