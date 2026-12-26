@@ -1,0 +1,22 @@
+{
+ "title": "カフェで、となりの視線が気になる…",
+ "article": "https://campus-gear.com/posts/laptop-privacy-filter.html",
+ "youtube": {"title": "カフェでESを書いてたら、となりの視線が…【のぞき見防止フィルム】", "description": "のぞき見防止フィルムは、インチ数だけでなく画面の比率も合わせて選びます。フィルムで防げない視線と、席の選び方も紹介します。", "tags": ["就活", "ノートパソコン", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "カフェで、就活の\n書類を書いています。", "say": "カフェで、就活の書類を書いています。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "カフェで就活", "title": "書類を\n**書いています**"}},
+  {"speaker": "paso", "line": "となりの人、\n見てる…？", "say": "となりの人、見てる……？", "face": "think", "pose": "think"},
+  {"speaker": "paso", "line": "名前も住所も\n丸見えじゃん！", "say": "名前も住所も、丸見えじゃん！", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "narr", "line": "そんなときは、のぞき見防止フィルムがあります。", "face": "surprise", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "横からの視線に", "title": "のぞき見防止\n**フィルム**"}},
+  {"speaker": "narr", "line": "横から見ると、画面が黒く見えるフィルムです。", "face": "normal", "pose": "point"},
+  {"speaker": "paso", "line": "13インチなら\nどれでもいい？", "say": "じゅうさんインチなら、どれでもいい？", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "いいえ。画面の比率も合わせて選びます。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "フィルムを買う前に", "title": "**確認すること**", "ui": "list", "items": ["画面の**インチ数**", "**16:10か16:9**か", "**付け外し**できるか"]}},
+  {"speaker": "paso", "line": "比率もあるの！？", "face": "surprise", "pose": "panic"},
+  {"speaker": "narr", "line": "うしろからの視線は防げません。壁ぎわの席も選びましょう。", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "壁を背にして\n安心じゃん！", "say": "壁を背にして、安心じゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "フィルムの選び方はブログで"}}
+ ]
+}
