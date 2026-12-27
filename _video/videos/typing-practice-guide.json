@@ -1,0 +1,23 @@
+{
+ "title": "タイピング、手元ばかり見ちゃう…",
+ "article": "https://campus-gear.com/posts/typing-practice-guide.html",
+ "youtube": {"title": "レポートを打つとき、手元ばかり見てない？【タイピング練習】", "description": "タイピングは、FとJに人差し指を置くところから。最初の目標は10分で300字、練習は1日10分くらいが目安です。", "tags": ["タイピング", "レポート", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "レポートを\n書いています。", "say": "レポートを書いています。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "レポートの夜", "title": "手元を見て\n**打っています**"}},
+  {"speaker": "paso", "line": "えっと…\nKはどこ？", "say": "えっと……、ケーはどこ？", "face": "think", "pose": "think"},
+  {"speaker": "paso", "line": "画面、英語の\nままじゃん！", "say": "画面、英語のままじゃん！", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "narr", "line": "まずは、指を置く場所から覚えましょう。", "face": "surprise", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "最初に覚えるのは", "title": "ホーム\n**ポジション**"}},
+  {"speaker": "narr", "line": "人差し指を、FとJに置きます。", "say": "人差し指を、エフとジェイに置きます。", "face": "normal", "pose": "point"},
+  {"speaker": "paso", "line": "出っぱりが\nついてる！", "say": "出っぱりがついてる！", "face": "surprise", "pose": "cheer"},
+  {"speaker": "narr", "line": "さわるだけで、指の場所がわかります。", "face": "happy", "pose": "idle"},
+  {"speaker": "narr", "line": "速さより、手元を見ないで正しく打つのが先です。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "タイピングの練習", "title": "**進める順番**", "ui": "list", "items": ["**指の位置**を覚える", "**単語**を打つ", "**文章**を打つ"]}},
+  {"speaker": "paso", "line": "毎日、何時間\nやるの？", "say": "毎日、何時間やるの？", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "1日10分くらいで大丈夫。最初の目標は、10分で300字です。", "say": "いちにち、じゅっぷんくらいで大丈夫。最初の目標は、じゅっぷんで、さんびゃく字です。", "face": "happy", "pose": "point"},
+  {"speaker": "paso", "line": "それなら\n続くじゃん！", "say": "それなら、続くじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "練習サイトの選び方はブログで"}}
+ ]
+}
