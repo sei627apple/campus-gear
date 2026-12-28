@@ -1,0 +1,23 @@
+{
+ "title": "新しい部屋、Wi-Fiがつながらない…",
+ "article": "https://campus-gear.com/posts/student-wifi-guide.html",
+ "youtube": {"title": "一人暮らしの部屋、ルーターを買えばネットは使える？【Wi-Fi】", "description": "Wi-Fiルーターだけでは、ネットは使えません。契約や買い物の前に、部屋の設備を管理会社に確認しましょう。", "tags": ["一人暮らし", "WiFi", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "一人暮らしが、\n始まりました。", "say": "一人暮らしが、始まりました。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "引っ越しの日", "title": "新しい部屋に\n**着きました**"}},
+  {"speaker": "paso", "line": "ルーターも\n買ってきた！", "say": "ルーターも、買ってきた！", "face": "proud", "pose": "cheer"},
+  {"speaker": "paso", "line": "ネットに\nつながらない！", "say": "ネットに、つながらない！", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "narr", "line": "ルーターだけでは、ネットは使えません。", "face": "surprise", "pose": "idle", "sfx": "pop",
+   "stage": {"type": "title", "kicker": "ルーターのほかに", "title": "**ネット回線**が\n必要です"}},
+  {"speaker": "paso", "line": "え、別のもの\nなの？", "say": "え、別のものなの？", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "回線が水道管で、ルーターは蛇口です。", "say": "回線が水道管で、ルーターは、じゃぐちです。", "face": "normal", "pose": "point"},
+  {"speaker": "narr", "line": "だから入居の前に、管理会社に聞いておきましょう。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "入居前に聞くこと", "title": "**管理会社に確認**", "ui": "list", "items": ["**入居日から**使える？", "**Wi-Fi**は付いてる？", "**ルーター**は必要？"]}},
+  {"speaker": "paso", "line": "Wi-Fi付きの\n部屋なら？", "say": "ワイファイ付きの部屋なら？", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "何も買わなくて大丈夫です。", "face": "happy", "pose": "idle"},
+  {"speaker": "narr", "line": "LANの差し込み口だけなら、ルーターを用意します。", "say": "ランの差し込み口だけなら、ルーターを用意します。", "face": "normal", "pose": "point"},
+  {"speaker": "paso", "line": "先に聞けば\nいいじゃん！", "say": "先に聞けば、いいじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "ルーターの選び方はブログで"}}
+ ]
+}
