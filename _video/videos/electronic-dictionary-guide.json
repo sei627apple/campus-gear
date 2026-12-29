@@ -1,0 +1,22 @@
+{
+ "title": "電子辞書、入学前に買うべき？",
+ "article": "https://campus-gear.com/posts/electronic-dictionary-guide.html",
+ "youtube": {"title": "大学生に電子辞書っているの？買う前に聞きたいこと【第二外国語】", "description": "電子辞書は、大学生全員に必要なものではありません。最初の授業で、おすすめの辞書と試験のルールを聞いてから決めましょう。", "tags": ["新入生", "第二外国語", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "もうすぐ、\n大学の入学です。", "say": "もうすぐ、大学の入学です。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "入学準備", "title": "電子辞書って\n**必要？**"}},
+  {"speaker": "paso", "line": "スマホで\nいいじゃん！", "say": "スマホで、いいじゃん！", "face": "smug", "pose": "cheer"},
+  {"speaker": "narr", "line": "でも試験では、スマホはほとんど使えません。", "face": "surprise", "pose": "idle", "sfx": "pop"},
+  {"speaker": "paso", "line": "じゃあ\n電子辞書だ！", "say": "じゃあ、電子辞書だ！", "face": "proud", "pose": "point"},
+  {"speaker": "narr", "line": "電子辞書も、禁止の試験があります。", "face": "normal", "pose": "idle"},
+  {"speaker": "paso", "line": "それもダメ\nなの！？", "say": "それも、ダメなの！？", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "narr", "line": "だから買う前に、最初の授業で聞きましょう。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "最初の授業で聞くこと", "title": "**先生に確認**", "ui": "list", "items": ["**おすすめ**の辞書は？", "授業で**アプリ**は使える？", "**試験**に持ち込める？"]}},
+  {"speaker": "paso", "line": "買うのは\nそのあと？", "say": "買うのは、そのあと？", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "はい。授業のあとで大丈夫です。", "face": "happy", "pose": "idle"},
+  {"speaker": "narr", "line": "英語を少し調べるだけなら、高校の電子辞書やアプリで足ります。", "face": "normal", "pose": "point"},
+  {"speaker": "paso", "line": "あわてなくて\nいいじゃん！", "say": "あわてなくて、いいじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "辞書の選び方はブログで"}}
+ ]
+}
