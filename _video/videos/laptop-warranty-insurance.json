@@ -1,0 +1,22 @@
+{
+ "title": "延長保証、落としても直せる？",
+ "article": "https://campus-gear.com/posts/laptop-warranty-insurance.html",
+ "youtube": {"title": "ノートパソコンを落とした…延長保証で直せる？【大学生】", "description": "ふつうの延長保証は、落下や水こぼしが対象外のことが多いです。年数より先に「何が対象か」を確認しましょう。", "tags": ["ノートパソコン", "新入生", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "大学に、パソコンを\n持っていく朝です。", "say": "大学に、パソコンを持っていく朝です。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "パソコンの保証", "title": "延長保証で\n**直せる？**"}},
+  {"speaker": "paso", "line": "長期保証だし\n安心じゃん！", "say": "長期保証だし、安心じゃん！", "face": "smug", "pose": "cheer"},
+  {"speaker": "narr", "line": "ところが、床に落としてしまいました。", "face": "surprise", "pose": "idle", "sfx": "glitch"},
+  {"speaker": "paso", "line": "でも保証で\n直るよね？", "say": "でも、保証で直るよね？", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "落とした故障は、対象外のことが多いです。", "face": "normal", "pose": "idle"},
+  {"speaker": "paso", "line": "えっ\nダメなの！？", "say": "えっ、ダメなの！？", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "narr", "line": "ふつうに使って壊れた故障だけ、という保証が多いんです。", "face": "sad", "pose": "idle"},
+  {"speaker": "narr", "line": "入る前に、この3つを確認しましょう。", "say": "入る前に、このみっつを確認しましょう。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "保証に入る前に", "title": "**何が対象か**を見る", "ui": "list", "items": ["**落下・水こぼし**は対象？", "修理代の**上限**は？", "いつまでに**申し込む**？"]}},
+  {"speaker": "paso", "line": "年数だけ\n見てた…", "say": "年数だけ、見てた…", "face": "sad", "pose": "slump"},
+  {"speaker": "narr", "line": "毎日持ち歩くなら、「物損付き」の保証も考えてみましょう。", "say": "毎日持ち歩くなら、ぶっそん付きの保証も考えてみましょう。", "face": "happy", "pose": "idle"},
+  {"speaker": "paso", "line": "先に見れば\nいいじゃん！", "say": "先に見れば、いいじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "保証の選び方はブログで"}}
+ ]
+}

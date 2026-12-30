@@ -28,8 +28,9 @@
 <link rel="stylesheet" href="../pasosuke.css">
 <meta name="google-adsense-account" content="ca-pub-4410044838831100">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4410044838831100" crossorigin="anonymous"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "卒論が消えないように、パソコンのバックアップを設定しておく", "description": "パソコンの故障や紛失でレポートや卒論が消えないように、バックアップの考え方と具体的な方法をまとめました。MacのTime Machine、Windowsのファイル履歴、クラウド、外付けSSDの使い方。", "datePublished": "2026-09-30", "dateModified": "2026-09-30", "mainEntityOfPage": "https://campus-gear.com/posts/pc-backup-guide.html", "image": "https://campus-gear.com/ogp.png", "author": {"@type": "Organization", "name": "キャンパスギア", "url": "https://campus-gear.com/"}, "publisher": {"@type": "Organization", "name": "キャンパスギア", "url": "https://campus-gear.com/"}, "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "卒論が消えないように、パソコンのバックアップを設定しておく", "description": "パソコンの故障や紛失でレポートや卒論が消えないように、バックアップの考え方と具体的な方法をまとめました。MacのTime Machine、Windowsのファイル履歴、クラウド、外付けSSDの使い方。", "datePublished": "2026-09-30", "dateModified": "2026-12-30", "mainEntityOfPage": "https://campus-gear.com/posts/pc-backup-guide.html", "image": "https://campus-gear.com/ogp.png", "author": {"@type": "Organization", "name": "キャンパスギア", "url": "https://campus-gear.com/"}, "publisher": {"@type": "Organization", "name": "キャンパスギア", "url": "https://campus-gear.com/"}, "inLanguage": "ja"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://campus-gear.com/"}, {"@type": "ListItem", "position": 2, "name": "PCトラブル", "item": "https://campus-gear.com/?cat=PC%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB"}, {"@type": "ListItem", "position": 3, "name": "卒論が消えないように、パソコンのバックアップを設定しておく"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "大学生はパソコンのバックアップをどこに取ればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "まずはクラウド、余裕があれば外付けSSDも足すのがおすすめです。パソコンの外に1か所でもコピーがあれば、故障や紛失で全部なくなる心配はかなり減ります。"}}, {"@type": "Question", "name": "クラウドに保存していれば、外付けSSDはいりませんか？", "acceptedAnswer": {"@type": "Answer", "text": "レポートや卒論を守るだけなら、クラウドだけでも始められます。ただし、クラウドは同期なので、消したり上書きしたりした内容も反映されます。大事なデータが多い人は、外付けSSDにもコピーがあると安心です。"}}, {"@type": "Question", "name": "Time Machineに使う外付けSSDの容量はどのくらい必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "Macのストレージの2倍以上が目安です。たとえば、ストレージが512GBのMacなら、1TB以上のものを選びます。"}}, {"@type": "Question", "name": "バックアップ用の外付けSSDに、ほかのファイルを入れてもいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "Time Machineに使うドライブは、バックアップ専用にするのがおすすめです。設定のときに中身が消去されることがあるので、すでにデータが入っているドライブは、先に中身を別の場所に移しておきましょう。 ※記事の内容は2026年12月時点のものです。最新の情報は公式サイトで確認してください。"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -46,7 +47,7 @@
   <nav class="crumbs" aria-label="現在地"><a href="../">ホーム</a><span>›</span><a href="../?cat=PCトラブル">PCトラブル</a></nav>
   <p class="pr">※この記事にはプロモーションが含まれることがあります</p>
   <h1>卒論が消えないように、パソコンのバックアップを設定しておく</h1>
-  <div class="article-meta"><span class="tag">PCトラブル</span><time datetime="2026-09-30">2026年9月30日</time><span>約4分で読めます</span></div>
+  <div class="article-meta"><span class="tag">PCトラブル</span><time datetime="2026-09-30">2026年9月30日</time><span>更新：<time datetime="2026-12-30">2026年12月30日</time></span><span>約6分で読めます</span></div>
   <details class="toc" open>
     <summary>目次</summary>
     <ol>
@@ -55,6 +56,7 @@
       <li><a href="#s3">外付けSSDにパソコンごとバックアップする</a></li>
       <li><a href="#s4">卒論は日付を付けて保存しておく</a></li>
       <li><a href="#s5">ちゃんと戻せるかも確かめておく</a></li>
+      <li><a href="#s6">よくある質問</a></li>
     </ol>
   </details>
   <div class="body">
@@ -94,17 +96,17 @@
     <div class="item-body">
       <p class="item-label">さがすときは</p>
       <p class="item-name">バックアップ用の外付けSSD</p>
-      <p class="item-note">パソコンのストレージと同じか、それより大きい容量のもの。持ち運ばないなら、容量あたりの値段が安いHDDでもかまいません。</p>
+      <p class="item-note">Macで使うなら、本体のストレージの2倍以上の容量が目安です。持ち運ばないなら、容量あたりの値段が安いHDDでもかまいません。</p>
     </div>
     <div class="item-links"><a class="item-btn amazon" href="https://af.moshimo.com/af/c/click?a_id=5965236&amp;p_id=170&amp;pc_id=185&amp;pl_id=4062&amp;url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25A4%2596%25E4%25BB%2598%25E3%2581%2591SSD%2520%25E3%2583%259D%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25AB%2520USB-C" target="_blank" rel="sponsored noopener" referrerpolicy="no-referrer-when-downgrade">Amazonで探す</a><a class="item-btn rakuten" href="https://af.moshimo.com/af/c/click?a_id=5965207&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A4%2596%25E4%25BB%2598%25E3%2581%2591SSD%2520%25E3%2583%259D%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25AB%2520USB-C%2F" target="_blank" rel="sponsored noopener" referrerpolicy="no-referrer-when-downgrade">楽天市場で探す</a><a class="item-btn yahoo" href="https://af.moshimo.com/af/c/click?a_id=5965218&amp;p_id=1225&amp;pc_id=1925&amp;pl_id=18502&amp;url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E5%25A4%2596%25E4%25BB%2598%25E3%2581%2591SSD%2520%25E3%2583%259D%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%2596%25E3%2583%25AB%2520USB-C" target="_blank" rel="sponsored noopener" referrerpolicy="no-referrer-when-downgrade">Yahoo!ショッピングで探す</a></div>
   </aside>
 
   <h3>Macの場合（Time Machine）</h3>
-  <p>外付けのSSD（またはHDD）をMacにつないで、「システム設定」→「一般」→「Time Machine」を開き、「バックアップディスクを追加」からつないだドライブを選びます。</p>
-  <p>あとは、ドライブをつないでいる間、1時間ごとに自動でバックアップしてくれます。「昨日の時点のファイルに戻したい」ということもできるので、間違えて大事な部分を消してしまったときにも役に立ちます。</p>
+  <p>外付けのSSD（またはHDD）をMacにつないで、「システム設定」→「一般」→「Time Machine」を開き、「バックアップディスクを追加」からつないだドライブを選びます。Appleは、Macのストレージの2倍以上の容量があるドライブを、Time Machine専用に使うことをすすめています（<a href="https://support.apple.com/en-us/104984" target="_blank" rel="noopener">Appleのサポート記事（英語）</a>、2026年12月時点）。</p>
+  <p>あとは、ドライブをつないでいる間、標準の設定では1時間ごとに自動でバックアップしてくれます。「昨日の時点のファイルに戻したい」ということもできるので、間違えて大事な部分を消してしまったときにも役に立ちます。</p>
 
   <h3>Windowsの場合（ファイル履歴）</h3>
-  <p>外付けドライブをつないで、コントロールパネルから「ファイル履歴」を開き、ドライブを選んで「オンにする」を押します。ドキュメントやデスクトップなどのフォルダが、定期的に自動でバックアップされます。ファイルを右クリックして「以前のバージョンの復元」を選ぶと、前の状態に戻すこともできます。</p>
+  <p>外付けドライブをつないで、コントロールパネルの「システムとセキュリティ」から「ファイル履歴」を開き、ドライブを選んで「オンにする」を押します。ドキュメントやデスクトップなどのフォルダが、定期的に自動でバックアップされます。ファイルを右クリックして「以前のバージョンの復元」を選ぶと、前の状態に戻すこともできます。くわしい手順は<a href="https://support.microsoft.com/ja-jp/windows/experience/backup-recovery/backup-and-restore-with-file-history" target="_blank" rel="noopener">Microsoftのサポート記事</a>にあります。</p>
   <p>Windowsには「Windows バックアップ」というアプリもあって、Microsoftアカウントを使って設定やフォルダをOneDriveにバックアップできます。</p>
 
   <div class="note">
@@ -147,6 +149,18 @@
   <h2 id="s5">ちゃんと戻せるかも確かめておく</h2>
   <p>バックアップを取っているつもりが、実は途中で止まっていた、ということもあります。月に1回くらい、バックアップからファイルを1つ開いてみて、ちゃんと戻せるかを確かめておくと安心です。</p>
   <p>全部を一度にやるのが面倒なら、まずは今日、作業フォルダをクラウドの中に移すところから始めてみてください。それだけでも、全部消えてしまうような事態はかなり防げます。外付けSSDの選び方は<a href="pc-accessories.html">周辺機器の記事</a>に書いています。</p>
+
+  <h2 id="s6">よくある質問</h2>
+  <h3>大学生はパソコンのバックアップをどこに取ればいいですか？</h3>
+  <p>まずはクラウド、余裕があれば外付けSSDも足すのがおすすめです。パソコンの外に1か所でもコピーがあれば、故障や紛失で全部なくなる心配はかなり減ります。</p>
+  <h3>クラウドに保存していれば、外付けSSDはいりませんか？</h3>
+  <p>レポートや卒論を守るだけなら、クラウドだけでも始められます。ただし、クラウドは同期なので、消したり上書きしたりした内容も反映されます。大事なデータが多い人は、外付けSSDにもコピーがあると安心です。</p>
+  <h3>Time Machineに使う外付けSSDの容量はどのくらい必要ですか？</h3>
+  <p>Macのストレージの2倍以上が目安です。たとえば、ストレージが512GBのMacなら、1TB以上のものを選びます。</p>
+  <h3>バックアップ用の外付けSSDに、ほかのファイルを入れてもいいですか？</h3>
+  <p>Time Machineに使うドライブは、バックアップ専用にするのがおすすめです。設定のときに中身が消去されることがあるので、すでにデータが入っているドライブは、先に中身を別の場所に移しておきましょう。</p>
+
+  <p class="small">※記事の内容は2026年12月時点のものです。最新の情報は公式サイトで確認してください。</p>
   </div>
 </article>
 <nav class="pager" aria-label="前後の記事"><a class="prev" href="pc-accessories.html"><span class="label">← 前の記事</span>ノートパソコンを買ったら、一緒にそろえたいもの</a><a class="next" href="freshman-gadget-checklist.html"><span class="label">次の記事 →</span>大学入学までにそろえたいパソコン・ガジェットのチェックリスト</a></nav>
@@ -184,7 +198,7 @@
     <li><a href="laptop-battery-care.html">ノートパソコンのバッテリーを長持ちさせる使い方：大学生が4年間使うために</a></li>
     <li><a href="pc-slow-fix.html">パソコンが急に重くなったとき、まず試すこと</a></li>
     <li><a href="university-laptop-guide.html">大学生のノートパソコン選び、スペックはどこを見ればいいのか</a></li>
-    <li><a href="electronic-dictionary-guide.html">大学生に電子辞書は必要？スマホの辞書アプリ・紙の辞書との違いと選び方</a></li>
+    <li><a href="laptop-warranty-insurance.html">大学生のノートパソコンに延長保証や保険は必要？入る前に確認すること</a></li>
   </ul>
 </section>
 </div>
