@@ -1,0 +1,21 @@
+{
+ "title": "そのモバイルバッテリー、パソコンに足りる？",
+ "article": "https://campus-gear.com/posts/laptop-power-bank-guide.html",
+ "youtube": {"title": "授業中にパソコンの充電が切れそう…モバイルバッテリーで足りる？【大学生】", "description": "ノートパソコンも充電するなら、モバイルバッテリーは容量だけでなく出力（W数）を確認しましょう。45W以上がひとつの目安です。", "tags": ["モバイルバッテリー", "ノートパソコン", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "3限の授業中です。", "say": "さんげんの授業中です。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "モバイルバッテリー", "title": "パソコンも\n**充電できる？**"}},
+  {"speaker": "paso", "line": "電池が\nあと5％！？", "say": "電池が、あと5パーセント！？", "face": "surprise", "pose": "panic", "sfx": "glitch"},
+  {"speaker": "narr", "line": "教室に、コンセントはありません。", "face": "sad", "pose": "idle"},
+  {"speaker": "paso", "line": "スマホ用の\nがあるじゃん！", "say": "スマホ用のが、あるじゃん！", "face": "smug", "pose": "cheer"},
+  {"speaker": "narr", "line": "ところが、つないでも充電されません。", "face": "think", "pose": "think"},
+  {"speaker": "paso", "line": "えっ\nなんで！？", "say": "えっ、なんで！？", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "narr", "line": "パソコンには、出力が足りないことが多いんです。", "face": "normal", "pose": "idle"},
+  {"speaker": "narr", "line": "買う前に、この3つを確認しましょう。", "say": "買う前に、このみっつを確認しましょう。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "パソコンも充電するなら", "title": "**W数**を見る", "ui": "list", "items": ["**USB PD**に対応", "出力は**45W以上**", "容量は**20000mAh**前後"]}},
+  {"speaker": "narr", "line": "付属の充電器と同じW数以上なら、より確実です。", "say": "付属の充電器と同じワット数以上なら、より確実です。", "face": "happy", "pose": "idle"},
+  {"speaker": "paso", "line": "充電器の字を\n見ればいいじゃん！", "say": "充電器の字を、見ればいいじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "選び方はブログで"}}
+ ]
+}
