@@ -1,0 +1,21 @@
+{
+ "title": "そのパソコン、プロジェクターにつながる？",
+ "article": "https://campus-gear.com/posts/usb-c-hub-guide.html",
+ "youtube": {"title": "ゼミ発表の直前、HDMIがささらない…ノートパソコンの確認した？【USB-Cハブ】", "description": "差し込み口がUSB-Cだけのノートパソコンで発表するなら、HDMI付きのハブか変換アダプタが必要です。買う前に、パソコンのUSB-Cが映像出力に対応しているかを確認しましょう。", "tags": ["USBCハブ", "ノートパソコン", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "ゼミ発表の、5分前です。", "say": "ゼミ発表の、ごふん前です。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "ゼミ発表", "title": "プロジェクターに\n**つながる？**"}},
+  {"speaker": "paso", "line": "準備は\nばっちり！", "say": "準備は、ばっちり！", "face": "smug", "pose": "cheer"},
+  {"speaker": "narr", "line": "教室のケーブルは、HDMIです。", "say": "教室のケーブルは、エイチディーエムアイです。", "face": "normal", "pose": "idle"},
+  {"speaker": "paso", "line": "あれ？\nささらない！", "say": "あれ？ささらない！", "face": "surprise", "pose": "panic", "sfx": "glitch"},
+  {"speaker": "narr", "line": "このパソコンの差し込み口は、USB-Cだけでした。", "say": "このパソコンの差し込み口は、ユーエスビー・シーだけでした。", "face": "panic", "pose": "panic", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "どうすれば\nいいの…", "say": "どうすれば、いいの…", "face": "sad", "pose": "slump"},
+  {"speaker": "narr", "line": "HDMI付きの、USB-Cハブがあればつなげます。", "say": "エイチディーエムアイ付きの、ユーエスビー・シーハブがあればつなげます。", "face": "normal", "pose": "idle"},
+  {"speaker": "narr", "line": "ただし、先にパソコン側を確認しましょう。", "say": "ただし、先にパソコンがわを確認しましょう。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "ハブを選ぶ前に", "title": "**映像出力**を見る", "ui": "list", "items": ["USB-Cが**映像出力**に対応", "教室の**ケーブルの種類**", "**前日まで**に一度映す"]}},
+  {"speaker": "narr", "line": "対応していないと、ハブをつないでも映らないことがあります。", "face": "think", "pose": "think"},
+  {"speaker": "paso", "line": "先に仕様表を\n見るじゃん！", "say": "先に仕様表を、見るじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "選び方はブログで"}}
+ ]
+}
