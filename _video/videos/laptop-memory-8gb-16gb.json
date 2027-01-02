@@ -1,0 +1,21 @@
+{
+ "title": "メモリは8GBと16GB、どっち？",
+ "article": "https://campus-gear.com/posts/laptop-memory-8gb-16gb.html",
+ "youtube": {"title": "タブを開きすぎて固まってない？大学生のノートパソコンのメモリは何GB【8GBと16GB】", "description": "4年間使うメインのノートパソコンなら、メモリは16GBがおすすめです。あとから増やせない機種が多いので、買うときに大学の推奨スペックと仕様表を確認しましょう。", "tags": ["ノートパソコン", "メモリ", "大学生"]},
+ "beats": [
+  {"speaker": "narr", "line": "レポートの、しめきり前です。", "face": "normal", "pose": "walk", "fx": "enter",
+   "stage": {"type": "title", "kicker": "パソコン選び", "title": "メモリは\n**何GB？**"}},
+  {"speaker": "paso", "line": "資料もタブも\n全部ひらく！", "say": "資料もタブも、全部ひらく！", "face": "smug", "pose": "cheer"},
+  {"speaker": "narr", "line": "Wordに、PDFに、たくさんのタブ。", "say": "ワードに、ピーディーエフに、たくさんのタブ。", "face": "normal", "pose": "idle"},
+  {"speaker": "paso", "line": "う、動きが\n重い…！", "say": "う、動きが、重い…！", "face": "panic", "pose": "panic", "sfx": "glitch"},
+  {"speaker": "narr", "line": "メモリが少ないと、同時に開いたときに重くなりやすいです。", "face": "sad", "pose": "slump", "sfx": "fail", "hold": 0.3, "ono": {"text": "ガーン", "color": "#e5484d", "left": 330, "top": 890}},
+  {"speaker": "paso", "line": "あとから\n足せばいい？", "say": "あとから、足せばいい？", "face": "think", "pose": "think"},
+  {"speaker": "narr", "line": "じつは、あとから増やせない機種が多いんです。", "face": "surprise", "pose": "idle"},
+  {"speaker": "narr", "line": "4年間使うなら、16GBがおすすめです。", "say": "よねんかん使うなら、じゅうろくギガがおすすめです。", "face": "normal", "pose": "point", "sfx": "pop",
+   "stage": {"type": "card", "tag": "メモリの目安", "title": "迷ったら**16GB**", "ui": "list", "items": ["8GBは**使い方をしぼれる人**", "**16GB**はほとんどの大学生", "32GBは**建築や3DCG**など"]}},
+  {"speaker": "narr", "line": "大学の指定があれば、そちらを優先しましょう。", "face": "normal", "pose": "idle"},
+  {"speaker": "paso", "line": "買う前に\n見るじゃん！", "say": "買う前に、見るじゃん！", "face": "sparkle", "pose": "cheer", "sfx": "sparkle", "ono": {"text": "キラーン", "color": "#f5c400", "left": 300, "top": 880}},
+  {"speaker": "paso", "line": "またね！", "face": "wink", "pose": "wave",
+   "stage": {"type": "end", "title": "大学生のパソコンの\n「困った」を解決", "note": "選び方はブログで"}}
+ ]
+}
